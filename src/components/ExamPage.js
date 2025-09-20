@@ -1,229 +1,620 @@
-import React, { useEffect, useState } from "react";
-import axios from "axios";
+import React, { useEffect, useState, useCallback, useRef } from "react";
+import api from "../api/api";
 import { useNavigate } from "react-router-dom";
 import "bootstrap/dist/css/bootstrap.min.css";
 import "bootstrap-icons/font/bootstrap-icons.css";
+import hljs from "highlight.js";
+import "highlight.js/styles/github-dark.css";
+
+// Helper component to format code in questions and options
+const FormattedContent = ({ content }) => {
+  const containerRef = useRef(null);
+  
+  useEffect(() => {
+    if (containerRef.current) {
+      containerRef.current.querySelectorAll('pre code').forEach((block) => {
+        hljs.highlightElement(block);
+      });
+    }
+  }, [content]);
+
+  if (!content) return null;
+  
+  const lines = content.split('\n');
+  const isCodeBlock = lines.some(line => line.startsWith('    ') || line.startsWith('\t'));
+  
+  if (isCodeBlock) {
+    return (
+      <div ref={containerRef} className="position-relative">
+        <pre className="bg-dark text-light p-3 rounded mb-0 overflow-auto">
+          <code>{content}</code>
+        </pre>
+        <span className="position-absolute top-0 end-0 bg-secondary text-white px-2 py-1 rounded-bottom fs-7">
+          Code
+        </span>
+      </div>
+    );
+  }
+  
+  return (
+    <div>
+      {lines.map((line, idx) => (
+        <p key={idx} className="mb-1">{line}</p>
+      ))}
+    </div>
+  );
+};
+
+const CameraPermissionModal = ({ show, onRetry }) => (
+  <div
+    className={`modal fade ${show ? "show d-block" : "d-none"}`}
+    tabIndex="-1"
+    style={{ backgroundColor: "rgba(0,0,0,0.5)" }}
+  >
+    <div className="modal-dialog modal-dialog-centered">
+      <div className="modal-content border-0 shadow-lg rounded-4">
+        <div className="modal-header bg-gradient text-white rounded-top-4" style={{ background: "linear-gradient(45deg, #dc3545, #ff6b6b)" }}>
+          <h5 className="modal-title">
+            <i className="bi bi-camera-video-off me-2" /> Camera Access Required
+          </h5>
+        </div>
+        <div className="modal-body text-center">
+          <p className="fs-6 text-muted mb-3">
+            To ensure exam integrity, webcam access is mandatory. Please allow access to continue.
+          </p>
+          <i className="bi bi-webcam fs-1 text-danger mb-3" />
+        </div>
+        <div className="modal-footer border-0 justify-content-center pb-4">
+          <button className="btn btn-lg btn-danger px-4 py-2 rounded-pill" onClick={onRetry}>
+            <i className="bi bi-arrow-repeat me-2" /> Grant Camera Access
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+);
+
+const SessionWarningModal = ({ show, onHide, count }) => (
+  <div className={`modal fade ${show ? "show d-block" : "d-none"}`} tabIndex="-1" style={{ backgroundColor: "rgba(0,0,0,0.5)" }}>
+    <div className="modal-dialog">
+      <div className="modal-content border-0 shadow-lg">
+        <div className="modal-header bg-warning text-dark">
+          <h5 className="modal-title"><i className="bi bi-exclamation-triangle me-2" /> Warning</h5>
+          <button type="button" className="btn-close" onClick={onHide}></button>
+        </div>
+        <div className="modal-body">
+          <p className="fw-medium">
+            You have switched tabs <span className="badge bg-danger mx-2">{count}</span> times. 
+          </p>
+          <div className="alert alert-danger py-1">
+            More than 4 switches will auto-submit your exam!
+          </div>
+        </div>
+        <div className="modal-footer border-0">
+          <button type="button" className="btn btn-dark rounded-pill px-4" onClick={onHide}>
+            Continue Exam
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+);
+
+const statusColors = {
+  answered: "success",
+  notAnswered: "danger",
+  review: "warning",
+  notVisited: "secondary",
+};
 
 const ExamPage = () => {
   const navigate = useNavigate();
   const [questions, setQuestions] = useState([]);
-  const [currentPage, setCurrentPage] = useState(1);
-  const [answers, setAnswers] = useState(() => {
-    const saved = localStorage.getItem("answers");
-    return saved ? JSON.parse(saved) : {};
+  const [currentQuestionIndex, setCurrentQuestionIndex] = useState(0);
+  const [answers, setAnswers] = useState({});
+  const [markedForReview, setMarkedForReview] = useState({});
+  const [visited, setVisited] = useState({});
+  const [candidate, setCandidate] = useState("");
+  const [showSubmitModal, setShowSubmitModal] = useState(false);
+  const [tabSwitchCount, setTabSwitchCount] = useState(0);
+  const [warningMessage, setWarningMessage] = useState("");
+  const [timeLeft, setTimeLeft] = useState(0);
+  const [examStarted, setExamStarted] = useState(false);
+  const [sessionWarning, setSessionWarning] = useState(false);
+  const [cameraPermission, setCameraPermission] = useState(false);
+  const [unansweredQuestions, setUnansweredQuestions] = useState([]);
+  const [statusCounts, setStatusCounts] = useState({
+    answered: 0,
+    notAnswered: 0,
+    review: 0,
+    notVisited: 0
   });
-  const [candidate, setCandidate] = useState("Candidate");
-  const [showModal, setShowModal] = useState(false);
 
-  const questionsPerPage = 2;
-  const totalPages = Math.ceil(questions.length / questionsPerPage);
-  const [timeLeft, setTimeLeft] = useState(() => {
-    const saved = localStorage.getItem("exam_timer");
-    return saved ? parseInt(saved) : 3600;
-  });
+  const timerRef = useRef(null);
+  const videoRef = useRef(null);
+  const visibilityTimeout = useRef(null);
+  const endsAtRef = useRef(null);
+  const webcamStreamRef = useRef(null);
 
-  useEffect(() => {
-    const token = localStorage.getItem("token");
-    if (!token) return navigate("/");
+  const currentQuestion = questions[currentQuestionIndex];
 
-    axios
-      .get("https://authqr.online/exambac/candidate/get/questions", {
-        headers: { Authorization: `Bearer ${token}` },
-      })
-      .then((res) => setQuestions(res.data.mcqs));
+  const formatTime = () => {
+    const minutes = Math.floor(timeLeft / 60).toString().padStart(2, "0");
+    const seconds = (timeLeft % 60).toString().padStart(2, "0");
+    return `${minutes}:${seconds}`;
+  };
 
-    axios
-      .get("https://authqr.online/exambac/candidate/profile", {
-        headers: { Authorization: `Bearer ${token}` },
-      })
-      .then((res) => setCandidate(res.data.candidate_name));
+  const toggleMarkForReview = () => {
+    if (!currentQuestion) return;
+    const qid = currentQuestion.question_id;
+    const updated = { ...markedForReview, [qid]: !markedForReview[qid] };
+    setMarkedForReview(updated);
+  };
+
+  const prepareSubmit = () => {
+    const unanswered = questions.reduce((acc, q, idx) => {
+      if (answers[q.question_id] === undefined) {
+        acc.push({ index: idx + 1, question_id: q.question_id });
+      }
+      return acc;
+    }, []);
+    setUnansweredQuestions(unanswered);
+    setShowSubmitModal(true);
+  };
+
+  const handleSubmit = useCallback(async () => {
+    if (timerRef.current) clearInterval(timerRef.current);
+    if (webcamStreamRef.current) {
+      webcamStreamRef.current.getTracks().forEach((t) => t.stop());
+      webcamStreamRef.current = null;
+    }
+
+    try {
+      await api.post("/candidate/submit/exam");
+      localStorage.removeItem("answers");
+      localStorage.removeItem("exam_ends_at");
+      navigate("/exam/response");
+    } catch {
+      navigate("/error", { state: { message: "Submission failed" } });
+    }
   }, [navigate]);
 
   useEffect(() => {
-    localStorage.setItem("exam_timer", timeLeft);
-    if (timeLeft <= 0) {
-      handleSubmit();
-      return;
-    }
-    const interval = setInterval(() => {
-      setTimeLeft((prev) => prev - 1);
-    }, 1000);
-    return () => clearInterval(interval);
-  }, [timeLeft]);
+    if (questions.length === 0) return;
+    
+    let counts = {
+      answered: 0,
+      notAnswered: 0,
+      review: 0,
+      notVisited: 0
+    };
+    
+    questions.forEach(q => {
+      const qid = q.question_id;
+      if (answers[qid] !== undefined) {
+        counts[markedForReview[qid] ? 'review' : 'answered']++;
+      } else if (markedForReview[qid]) {
+        counts.review++;
+      } else if (visited[qid]) {
+        counts.notAnswered++;
+      } else {
+        counts.notVisited++;
+      }
+    });
+    
+    setStatusCounts(counts);
+  }, [questions, answers, markedForReview, visited]);
 
   useEffect(() => {
-    localStorage.setItem("answers", JSON.stringify(answers));
-  }, [answers]);
+    if (!examStarted || timeLeft <= 0) return;
 
-  const handleAnswer = (qid, optIndex) => {
-    const selectedLetter = String.fromCharCode(65 + optIndex);
-    setAnswers({ ...answers, [qid]: selectedLetter });
+    timerRef.current = setInterval(() => {
+      setTimeLeft((prev) => {
+        const newTime = prev - 1;
+        if (newTime <= 0) {
+          clearInterval(timerRef.current);
+          handleSubmit();
+          return 0;
+        }
+        return newTime;
+      });
+    }, 1000);
 
-    const token = localStorage.getItem("token");
-    axios
-      .post(
-        "https://authqr.online/exambac/candidate/answer",
-        { question_id: qid, answer: selectedLetter },
-        { headers: { Authorization: `Bearer ${token}` } }
-      )
-      .catch(console.error);
+    return () => clearInterval(timerRef.current);
+  }, [examStarted, timeLeft, handleSubmit]);
+
+  useEffect(() => {
+    const loadData = async () => {
+      try {
+        const [profileRes, questionsRes] = await Promise.all([
+          api.get("/candidate/profile"),
+          api.get("/candidate/get/questions"),
+        ]);
+
+        setCandidate(profileRes.data.candidate_name);
+        setQuestions(questionsRes.data.mcqs || []);
+
+        const savedAnswers = JSON.parse(localStorage.getItem("answers") || "{}");
+        const serverAnswers = await api.get("/candidate/get/all/answers");
+        setAnswers({ ...serverAnswers.data.answers, ...savedAnswers });
+
+        const storedEndsAt = localStorage.getItem("exam_ends_at");
+
+        if (!storedEndsAt) {
+          const { data } = await api.post("/candidate/start_exam");
+          endsAtRef.current = data.ends_at;
+          localStorage.setItem("exam_ends_at", data.ends_at);
+          setExamStarted(true);
+
+          const remaining = Math.floor((new Date(data.ends_at) - new Date()) / 1000);
+          setTimeLeft(Math.max(0, remaining));
+        } else {
+          endsAtRef.current = storedEndsAt;
+          setExamStarted(true);
+
+          const remaining = Math.floor((new Date(storedEndsAt) - new Date()) / 1000);
+          setTimeLeft(Math.max(0, remaining));
+        }
+      } catch {
+        navigate("/error", { state: { message: "Initialization failed" } });
+      }
+    };
+
+    loadData();
+  }, [navigate]);
+
+  useEffect(() => {
+    const handleVisibilityChange = async () => {
+      if (document.hidden) {
+        setSessionWarning(true);
+        try {
+          const { data } = await api.post("/candidate/log_tab_switch");
+          setTabSwitchCount(data.tab_switch_count);
+          if (data.auto_submitted) return handleSubmit();
+          setWarningMessage(data.message);
+          visibilityTimeout.current = setTimeout(() => setWarningMessage(""), 5000);
+        } catch (error) {
+          if (error.response?.status === 403) {
+            alert("Disqualified: " + error.response.data.message);
+            handleSubmit();
+          }
+        }
+      }
+    };
+
+    const blockShortcuts = (e) => {
+      if (
+        e.key === "F12" ||
+        (e.ctrlKey && e.shiftKey && ["i", "j", "c"].includes(e.key.toLowerCase())) ||
+        (e.ctrlKey && ["r"].includes(e.key.toLowerCase()))
+      ) {
+        e.preventDefault();
+      }
+    };
+
+    document.addEventListener("visibilitychange", handleVisibilityChange);
+    document.addEventListener("keydown", blockShortcuts);
+    document.addEventListener("contextmenu", (e) => e.preventDefault());
+
+    return () => {
+      document.removeEventListener("visibilitychange", handleVisibilityChange);
+      document.removeEventListener("keydown", blockShortcuts);
+      document.removeEventListener("contextmenu", (e) => e.preventDefault());
+      clearTimeout(visibilityTimeout.current);
+    };
+  }, [handleSubmit]);
+
+  const streamWebcam = useCallback(async () => {
+    try {
+      if (webcamStreamRef.current) {
+        webcamStreamRef.current.getTracks().forEach(track => track.stop());
+        webcamStreamRef.current = null;
+      }
+
+      const stream = await navigator.mediaDevices.getUserMedia({ video: true });
+      webcamStreamRef.current = stream;
+      if (videoRef.current) videoRef.current.srcObject = stream;
+      setCameraPermission(true);
+    } catch (err) {
+      setCameraPermission(false);
+      webcamStreamRef.current = null;
+    }
+  }, []);
+
+  useEffect(() => {
+    streamWebcam();
+    
+    return () => {
+      if (webcamStreamRef.current) {
+        webcamStreamRef.current.getTracks().forEach(track => track.stop());
+        webcamStreamRef.current = null;
+      }
+    };
+  }, [streamWebcam]);
+
+  const handleAnswer = (question_id, option) => {
+    if (!cameraPermission) return;
+    const updatedAnswers = { ...answers, [question_id]: option };
+    setAnswers(updatedAnswers);
+    localStorage.setItem("answers", JSON.stringify(updatedAnswers));
+    api.post("/candidate/answer", { question_id, answer: option }).catch(() => {});
   };
 
-  const handleSubmit = () => {
-    const token = localStorage.getItem("token");
-    axios
-      .post("https://authqr.online/exambac/candidate/submit/exam", {}, {
-        headers: { Authorization: `Bearer ${token}` },
-      })
-      .then(() => {
-        localStorage.removeItem("exam_timer");
-        localStorage.removeItem("answers");
-        navigate("/exam/response");
-      })
-      .catch(console.error);
-  };
+  useEffect(() => {
+    if (currentQuestion) {
+      setVisited(prev => ({ ...prev, [currentQuestion.question_id]: true }));
+    }
+  }, [currentQuestion]);
 
-  const formatTime = () => {
-    const mins = Math.floor(timeLeft / 60);
-    const secs = timeLeft % 60;
-    return `${String(mins).padStart(2, "0")}:${String(secs).padStart(2, "0")}`;
+  const getQuestionStatus = (qid) => {
+    if (answers[qid] !== undefined) {
+      return markedForReview[qid] ? 'review' : 'answered';
+    } else if (markedForReview[qid]) {
+      return 'review';
+    } else if (visited[qid]) {
+      return 'notAnswered';
+    } else {
+      return 'notVisited';
+    }
   };
-
-  const paginatedQuestions = questions.slice(
-    (currentPage - 1) * questionsPerPage,
-    currentPage * questionsPerPage
-  );
 
   return (
-    <div className="container-fluid bg-light min-vh-100 py-4 px-4">
-      <div className="d-flex justify-content-between align-items-center mb-4 p-3 bg-white shadow rounded">
-        <h4 className="text-primary mb-0">
-          <i className="bi bi-person-circle me-2"></i> {candidate}
-        </h4>
-        <h5 className="text-danger mb-0">
-          <i className="bi bi-clock me-2"></i> {formatTime()}
-        </h5>
+    <div className="container-fluid p-0 min-vh-100 d-flex flex-column bg-light">
+      {/* Header */}
+      <div className="d-flex justify-content-between align-items-center p-3 bg-white shadow-sm border-bottom">
+        <div className="d-flex align-items-center">
+          <i className="bi bi-patch-check-fill text-primary fs-3 me-2"></i>
+          <h4 className="mb-0 fw-bold text-primary">Shamgar Exam</h4>
+        </div>
+        <div className="text-end">
+          <div className="d-flex align-items-center justify-content-end">
+            <i className="bi bi-clock-history text-danger fs-4 me-2"></i>
+            <div className="fs-4 fw-bold text-danger">{formatTime()}</div>
+          </div>
+          <small className="text-muted d-block">Candidate: {candidate}</small>
+        </div>
       </div>
 
-      <div className="row">
-        {/* Left Sidebar with Question Numbers */}
-        <div className="col-md-2 mb-4">
-          <div className="bg-white shadow rounded p-3">
-            <h6 className="text-center mb-3 text-secondary">📘 Questions</h6>
-            <div className="d-flex flex-wrap justify-content-center">
-              {questions.map((q, i) => (
+      {warningMessage && (
+        <div className="alert alert-danger m-3 d-flex align-items-center">
+          <i className="bi bi-exclamation-triangle-fill me-2 fs-5"></i>
+          <span>{warningMessage}</span>
+        </div>
+      )}
+
+      <div className="row flex-grow-1 m-0">
+        {/* Questions Panel */}
+        <div className="col-lg-8 p-3">
+          <div className="card h-100 border-0 shadow-sm">
+            <div className="card-header bg-primary text-white d-flex justify-content-between align-items-center">
+              <span className="fw-medium">
+                Question {currentQuestionIndex + 1} of {questions.length}
+              </span>
+              {markedForReview[currentQuestion?.question_id] && (
+                <span className="badge bg-warning">
+                  <i className="bi bi-bookmark me-1"></i> Marked for Review
+                </span>
+              )}
+            </div>
+            <div className="card-body overflow-auto">
+              <div className="card-title mb-4 fw-normal">
+                <FormattedContent content={currentQuestion?.question} />
+              </div>
+              <div className="vstack gap-3">
+                {currentQuestion?.options?.map((opt, idx) => {
+                  const prefix = opt.substring(0, 2);
+                  const content = opt.substring(3);
+                  
+                  return (
+                    <div 
+                      key={idx}
+                      className={`p-3 rounded-3 border cursor-pointer transition-all ${
+                        answers[currentQuestion?.question_id] === prefix
+                          ? "bg-primary text-white border-primary"
+                          : "bg-white hover-shadow"
+                      }`}
+                      onClick={() => 
+                        cameraPermission && handleAnswer(currentQuestion.question_id, prefix)
+                      }
+                    >
+                      <div className="d-flex align-items-start">
+                        <span className="fw-bold me-3">{prefix}</span>
+                        <div className="flex-grow-1">
+                          <FormattedContent content={content} />
+                        </div>
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+            <div className="card-footer bg-light d-flex justify-content-between">
+              <button
+                className={`btn ${
+                  markedForReview[currentQuestion?.question_id]
+                    ? "btn-warning"
+                    : "btn-outline-warning"
+                }`}
+                onClick={toggleMarkForReview}
+                disabled={!cameraPermission}
+              >
+                <i className="bi bi-bookmark me-2" />
+                {markedForReview[currentQuestion?.question_id]
+                  ? "Unmark Review"
+                  : "Mark for Review"}
+              </button>
+
+              <div className="d-flex gap-2">
                 <button
-                  key={i}
-                  className={`btn m-1 btn-sm ${
-                    answers[q.question_id] ? "btn-success" : "btn-outline-dark"
-                  }`}
+                  className="btn btn-outline-danger"
+                  onClick={() => {
+                    const newAnswers = { ...answers };
+                    delete newAnswers[currentQuestion?.question_id];
+                    setAnswers(newAnswers);
+                    localStorage.setItem("answers", JSON.stringify(newAnswers));
+                  }}
+                  disabled={!cameraPermission}
+                >
+                  Clear Response
+                </button>
+                <button
+                  className="btn btn-outline-secondary"
+                  disabled={currentQuestionIndex === 0}
                   onClick={() =>
-                    setCurrentPage(Math.floor(i / questionsPerPage) + 1)
+                    setCurrentQuestionIndex((prev) => Math.max(0, prev - 1))
                   }
                 >
-                  {i + 1}
+                  <i className="bi bi-arrow-left me-1"></i> Previous
                 </button>
-              ))}
+                <button
+                  className="btn btn-primary"
+                  onClick={() =>
+                    setCurrentQuestionIndex((prev) =>
+                      Math.min(prev + 1, questions.length - 1)
+                    )
+                  }
+                >
+                  {currentQuestionIndex === questions.length - 1 
+                    ? "Finish" 
+                    : <><i className="bi bi-arrow-right me-1"></i> Next</>
+                  }
+                </button>
+              </div>
             </div>
           </div>
         </div>
 
-        {/* Right Side: Questions + Navigation */}
-        <div className="col-md-10">
-          {paginatedQuestions.map((q, idx) => (
-            <div key={q.question_id} className="card mb-4 border-0 shadow-sm">
-              <div className="card-header bg-primary text-white fw-bold">
-                Question {(currentPage - 1) * questionsPerPage + idx + 1}
-              </div>
-              <div className="card-body bg-white">
-                <p className="fw-semibold text-dark">{q.question}</p>
-                {q.options.map((opt, i) => (
-                  <div className="form-check mb-2" key={i}>
-                    <input
-                      className="form-check-input"
-                      type="radio"
-                      name={`q-${q.question_id}`}
-                      id={`q-${q.question_id}-opt-${i}`}
-                      checked={
-                        answers[q.question_id] === String.fromCharCode(65 + i)
-                      }
-                      onChange={() => handleAnswer(q.question_id, i)}
-                    />
-                    <label
-                      className="form-check-label text-dark"
-                      htmlFor={`q-${q.question_id}-opt-${i}`}
-                    >
-                      <strong>{String.fromCharCode(65 + i)}.</strong> {opt}
-                    </label>
+        {/* Palette + Camera Panel */}
+        <div className="col-lg-4 p-3">
+          <div className="card h-100 border-0 shadow-sm">
+            <div className="card-header bg-info text-white d-flex justify-content-between align-items-center">
+              <span>Question Palette</span>
+              <span className="badge bg-light text-dark fs-6">
+                {questions.length} Questions
+              </span>
+            </div>
+            <div className="card-body d-flex flex-column">
+              {/* Status Summary Bar */}
+              <div className="d-flex justify-content-between mb-3 p-2 bg-white rounded-3 border">
+                {Object.entries(statusCounts).map(([status, count]) => (
+                  <div key={status} className="d-flex flex-column align-items-center">
+                    <div className="d-flex align-items-center mb-1">
+                      <span className={`badge bg-${statusColors[status]} me-1`} style={{ width: 12, height: 12, borderRadius: '50%' }}></span>
+                      <span className="fw-bold small">{count}</span>
+                    </div>
+                    <small className="text-capitalize text-muted" style={{ fontSize: "0.65rem" }}>
+                      {status.replace(/([A-Z])/g, ' $1').toLowerCase()}
+                    </small>
                   </div>
                 ))}
               </div>
+              
+              {/* Question Grid */}
+              <div className="d-grid gap-2 mb-3" style={{ gridTemplateColumns: "repeat(5, 1fr)" }}>
+                {questions.map((q, idx) => {
+                  const status = getQuestionStatus(q.question_id);
+                  return (
+                    <button
+                      key={q.question_id}
+                      className={`btn btn-sm btn-${statusColors[status]} position-relative`}
+                      onClick={() => setCurrentQuestionIndex(idx)}
+                    >
+                      {idx + 1}
+                      {status === 'review' && (
+                        <span className="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-warning">
+                          <i className="bi bi-bookmark"></i>
+                        </span>
+                      )}
+                    </button>
+                  );
+                })}
+              </div>
+
+              {/* Camera Section */}
+              <div className="mt-auto">
+                <div className="d-flex align-items-center justify-content-between mb-3">
+                  <div className="fw-medium">Live Proctoring</div>
+                  <div className={`badge ${cameraPermission ? "bg-success" : "bg-danger"}`}>
+                    {cameraPermission ? "Active" : "Disabled"}
+                  </div>
+                </div>
+                <div className="d-flex justify-content-center mb-3">
+                  <div className="rounded-circle overflow-hidden border border-2 border-primary" style={{ width: 120, height: 120 }}>
+                    <video
+                      ref={videoRef}
+                      width="120"
+                      height="120"
+                      muted
+                      autoPlay
+                      playsInline
+                      style={{ objectFit: "cover", transform: "scaleX(-1)" }}
+                    />
+                  </div>
+                </div>
+                
+                <button 
+                  className="btn btn-danger w-100 rounded-pill py-2 fw-medium"
+                  onClick={prepareSubmit}
+                >
+                  <i className="bi bi-check-circle me-2"></i> Submit Exam
+                </button>
+              </div>
             </div>
-          ))}
-
-          {/* Navigation Buttons */}
-          <div className="d-flex justify-content-between mt-4">
-            <button
-              className="btn btn-outline-secondary"
-              disabled={currentPage === 1}
-              onClick={() => setCurrentPage(currentPage - 1)}
-            >
-              ⬅ Previous
-            </button>
-
-            <button
-              className="btn btn-danger"
-              onClick={() => setShowModal(true)}
-            >
-              🚨 Submit Exam
-            </button>
-
-            <button
-              className="btn btn-success"
-              disabled={currentPage === totalPages}
-              onClick={() => setCurrentPage(currentPage + 1)}
-            >
-              Next ➡
-            </button>
           </div>
         </div>
       </div>
 
       {/* Submit Confirmation Modal */}
-      {showModal && (
-        <div
-          className="modal fade show d-block"
-          tabIndex="-1"
-          style={{ backgroundColor: "rgba(0,0,0,0.5)" }}
-        >
+      {showSubmitModal && (
+        <div className="modal fade show d-block" tabIndex="-1" style={{ backgroundColor: "rgba(0,0,0,0.5)" }}>
           <div className="modal-dialog modal-dialog-centered">
-            <div className="modal-content">
+            <div className="modal-content border-0 shadow-lg">
               <div className="modal-header bg-danger text-white">
-                <h5 className="modal-title">Confirm Submission</h5>
-                <button
-                  type="button"
-                  className="btn-close"
-                  onClick={() => setShowModal(false)}
-                ></button>
+                <h5 className="modal-title">
+                  <i className="bi bi-exclamation-triangle me-2" /> Confirm Submission
+                </h5>
+                <button type="button" className="btn-close btn-close-white" onClick={() => setShowSubmitModal(false)}></button>
               </div>
               <div className="modal-body">
-                <p>Are you sure you want to submit your exam?</p>
+                {unansweredQuestions.length > 0 && (
+                  <div className="alert alert-warning d-flex align-items-center">
+                    <i className="bi bi-exclamation-circle me-2 fs-5"></i>
+                    <div>
+                      <span className="d-block fw-medium mb-1">Unanswered Questions:</span>
+                      <div className="d-flex flex-wrap gap-1">
+                        {unansweredQuestions.map(q => (
+                          <span key={q.question_id} className="badge bg-dark me-1">
+                            {q.index}
+                          </span>
+                        ))}
+                      </div>
+                    </div>
+                  </div>
+                )}
+                <p className="mb-0">Are you sure you want to submit your exam?</p>
               </div>
-              <div className="modal-footer">
-                <button
-                  className="btn btn-secondary"
-                  onClick={() => setShowModal(false)}
-                >
+              <div className="modal-footer border-0">
+                <button className="btn btn-secondary rounded-pill px-4" onClick={() => setShowSubmitModal(false)}>
                   Cancel
                 </button>
-                <button className="btn btn-danger" onClick={handleSubmit}>
-                  Submit Now
+                <button className="btn btn-danger rounded-pill px-4" onClick={handleSubmit}>
+                  Confirm Submit
                 </button>
               </div>
             </div>
           </div>
         </div>
       )}
+
+      {/* Camera Permission Modal */}
+      <CameraPermissionModal show={!cameraPermission} onRetry={streamWebcam} />
+      
+      {/* Tab Switch Warning Modal */}
+      <SessionWarningModal 
+        show={sessionWarning} 
+        onHide={() => setSessionWarning(false)} 
+        count={tabSwitchCount} 
+      />
     </div>
   );
 };
