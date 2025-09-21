@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const api = axios.create({
-  baseURL: "",
+  baseURL: "https://asses.shamgar.online/back",
 });
 
 api.interceptors.request.use((config) => {
