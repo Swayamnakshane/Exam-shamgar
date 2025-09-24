@@ -1,0 +1,4202 @@
+[
+  {
+    "id": 1,
+    "question": "What will be the output of the following Python code?\n\nclass A:\n    def __init__(self):\n        self.x = 10\n\n    def display(self):\n        print(self.x)\n\na = A()\na.display()",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: Logical error but no exception",
+      "C: Nothing is printed",
+      "D: Both A and B"
+    ],
+    "answer": "A",
+    "topic": "OOP",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013455"
+  },
+  {
+    "id": 2,
+    "question": "What will be the output of the following Python code?\n\nimport re\ntext = \"Call me at 9123456789 or 8123456780\"\npattern = r\"\\b\\d{10}\\b\"\nmatches = re.findall(pattern, text)\n\nfor num in matches:\n    print(num)",
+    "options": [
+      "A: An exception is raised",
+      "B: Code runs and prints correct output",
+      "C: None of the above",
+      "D: Logical error but no exception"
+    ],
+    "answer": "C",
+    "topic": "Regex",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013455"
+  },
+  {
+    "id": 3,
+    "question": "What will be the output of the following Python code?\n\nclass Test:\n    def __enter__(self):\n        print(\"Enter\")\n        return \"Inside\"\n    def __exit__(self, *args):\n        print(\"Exit\")\n\nwith Test() as val:\n    print(val)",
+    "options": [
+      "A: An exception is raised",
+      "B: Code runs and prints correct output",
+      "C: Output depends on Python version",
+      "D: Logical error but no exception"
+    ],
+    "answer": "A",
+    "topic": "Context Managers",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013455"
+  },
+  {
+    "id": 4,
+    "question": "What will be the output of the following Python code?\n\nclass A:\n    def __init__(self):\n        self.x = 10\n\n    def display(self):\n        print(self.x)\n\na = A()\na.display()",
+    "options": [
+      "A: None of the above",
+      "B: An exception is raised",
+      "C: Code runs and prints correct output",
+      "D: Logical error but no exception"
+    ],
+    "answer": "A",
+    "topic": "OOP",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013455"
+  },
+  {
+    "id": 5,
+    "question": "What will be the output of the following Python code?\n\nclass A:\n    def __init__(self):\n        self.x = 10\n\n    def display(self):\n        print(self.x)\n\na = A()\na.display()",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: Only B is true",
+      "C: Nothing is printed",
+      "D: An exception is raised"
+    ],
+    "answer": "A",
+    "topic": "OOP",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013455"
+  },
+  {
+    "id": 6,
+    "question": "What will be the output of the following Python code?\n\nfrom dataclasses import dataclass\n\n@dataclass\nclass Book:\n    title: str\n    pages: int\n\nb = Book(\"Python\", 300)\nprint(b.title)\nprint(b.pages)",
+    "options": [
+      "A: Both A and B",
+      "B: Logical error but no exception",
+      "C: An exception is raised",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "A",
+    "topic": "Dataclasses",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013455"
+  },
+  {
+    "id": 7,
+    "question": "What will be the output of the following Python code?\n\ntry:\n    a = 10\n    b = 0\n    result = a / b\nexcept ZeroDivisionError:\n    print(\"Division by zero\")\nelse:\n    print(result)\nfinally:\n    print(\"Cleanup done\")",
+    "options": [
+      "A: An exception is raised",
+      "B: Logical error but no exception",
+      "C: Only B is true",
+      "D: Nothing is printed"
+    ],
+    "answer": "D",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013455"
+  },
+  {
+    "id": 8,
+    "question": "What will be the output of the following Python code?\n\ndef factorial(n):\n    if n <= 1:\n        return 1\n    return n * factorial(n - 1)\n\nprint(factorial(3))\nprint(factorial(4))\nprint(factorial(5))",
+    "options": [
+      "A: Logical error but no exception",
+      "B: Code runs and prints correct output",
+      "C: An exception is raised",
+      "D: Output depends on Python version"
+    ],
+    "answer": "C",
+    "topic": "Recursion",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013455"
+  },
+  {
+    "id": 9,
+    "question": "What will be the output of the following Python code?\n\nimport re\ntext = \"Call me at 9123456789 or 8123456780\"\npattern = r\"\\b\\d{10}\\b\"\nmatches = re.findall(pattern, text)\n\nfor num in matches:\n    print(num)",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: Nothing is printed",
+      "C: Only B is true",
+      "D: An exception is raised"
+    ],
+    "answer": "A",
+    "topic": "Regex",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013455"
+  },
+  {
+    "id": 10,
+    "question": "What will be the output of the following Python code?\n\nfrom dataclasses import dataclass\n\n@dataclass\nclass Book:\n    title: str\n    pages: int\n\nb = Book(\"Python\", 300)\nprint(b.title)\nprint(b.pages)",
+    "options": [
+      "A: An exception is raised",
+      "B: Only B is true",
+      "C: Logical error but no exception",
+      "D: Nothing is printed"
+    ],
+    "answer": "A",
+    "topic": "Dataclasses",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013455"
+  },
+  {
+    "id": 11,
+    "question": "What will be the output of the following Python code?\n\ndef factorial(n):\n    if n <= 1:\n        return 1\n    return n * factorial(n - 1)\n\nprint(factorial(3))\nprint(factorial(4))\nprint(factorial(5))",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: Both A and B",
+      "C: Nothing is printed",
+      "D: An exception is raised"
+    ],
+    "answer": "D",
+    "topic": "Recursion",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013455"
+  },
+  {
+    "id": 12,
+    "question": "What will be the output of the following Python code?\n\nclass Test:\n    def __enter__(self):\n        print(\"Enter\")\n        return \"Inside\"\n    def __exit__(self, *args):\n        print(\"Exit\")\n\nwith Test() as val:\n    print(val)",
+    "options": [
+      "A: Nothing is printed",
+      "B: Both A and B",
+      "C: Code runs and prints correct output",
+      "D: An exception is raised"
+    ],
+    "answer": "A",
+    "topic": "Context Managers",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013455"
+  },
+  {
+    "id": 13,
+    "question": "What will be the output of the following Python code?\n\ndef multiplier(factor):\n    def multiply(x):\n        return x * factor\n    return multiply\n\ndouble = multiplier(2)\ntriple = multiplier(3)\nprint(double(5), triple(5))",
+    "options": [
+      "A: Nothing is printed",
+      "B: An exception is raised",
+      "C: Both A and B",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "D",
+    "topic": "Closures",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013455"
+  },
+  {
+    "id": 14,
+    "question": "What will be the output of the following Python code?\n\ndef factorial(n):\n    if n <= 1:\n        return 1\n    return n * factorial(n - 1)\n\nprint(factorial(3))\nprint(factorial(4))\nprint(factorial(5))",
+    "options": [
+      "A: Output depends on Python version",
+      "B: An exception is raised",
+      "C: Logical error but no exception",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "D",
+    "topic": "Recursion",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013455"
+  },
+  {
+    "id": 15,
+    "question": "What will be the output of the following Python code?\n\nclass Test:\n    def __enter__(self):\n        print(\"Enter\")\n        return \"Inside\"\n    def __exit__(self, *args):\n        print(\"Exit\")\n\nwith Test() as val:\n    print(val)",
+    "options": [
+      "A: Nothing is printed",
+      "B: An exception is raised",
+      "C: None of the above",
+      "D: Logical error but no exception"
+    ],
+    "answer": "C",
+    "topic": "Context Managers",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013455"
+  },
+  {
+    "id": 16,
+    "question": "What will be the output of the following Python code?\n\nclass Test:\n    def __enter__(self):\n        print(\"Enter\")\n        return \"Inside\"\n    def __exit__(self, *args):\n        print(\"Exit\")\n\nwith Test() as val:\n    print(val)",
+    "options": [
+      "A: Logical error but no exception",
+      "B: Code runs and prints correct output",
+      "C: Both A and B",
+      "D: Nothing is printed"
+    ],
+    "answer": "B",
+    "topic": "Context Managers",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013455"
+  },
+  {
+    "id": 17,
+    "question": "What will be the output of the following Python code?\n\nfrom dataclasses import dataclass\n\n@dataclass\nclass Book:\n    title: str\n    pages: int\n\nb = Book(\"Python\", 300)\nprint(b.title)\nprint(b.pages)",
+    "options": [
+      "A: Logical error but no exception",
+      "B: An exception is raised",
+      "C: Code runs and prints correct output",
+      "D: None of the above"
+    ],
+    "answer": "C",
+    "topic": "Dataclasses",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013455"
+  },
+  {
+    "id": 18,
+    "question": "What will be the output of the following Python code?\n\ndef multiplier(factor):\n    def multiply(x):\n        return x * factor\n    return multiply\n\ndouble = multiplier(2)\ntriple = multiplier(3)\nprint(double(5), triple(5))",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: Nothing is printed",
+      "C: An exception is raised",
+      "D: None of the above"
+    ],
+    "answer": "C",
+    "topic": "Closures",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013455"
+  },
+  {
+    "id": 19,
+    "question": "What will be the output of the following Python code?\n\nclass A:\n    def __init__(self):\n        self.x = 10\n\n    def display(self):\n        print(self.x)\n\na = A()\na.display()",
+    "options": [
+      "A: Nothing is printed",
+      "B: Code runs and prints correct output",
+      "C: Output depends on Python version",
+      "D: An exception is raised"
+    ],
+    "answer": "B",
+    "topic": "OOP",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013455"
+  },
+  {
+    "id": 20,
+    "question": "What will be the output of the following Python code?\n\nimport re\ntext = \"Call me at 9123456789 or 8123456780\"\npattern = r\"\\b\\d{10}\\b\"\nmatches = re.findall(pattern, text)\n\nfor num in matches:\n    print(num)",
+    "options": [
+      "A: Nothing is printed",
+      "B: Logical error but no exception",
+      "C: Both A and B",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "D",
+    "topic": "Regex",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013455"
+  },
+  {
+    "id": 21,
+    "question": "What will be the output of the following Python code?\n\ndef multiplier(factor):\n    def multiply(x):\n        return x * factor\n    return multiply\n\ndouble = multiplier(2)\ntriple = multiplier(3)\nprint(double(5), triple(5))",
+    "options": [
+      "A: Both A and B",
+      "B: Code runs and prints correct output",
+      "C: Nothing is printed",
+      "D: Logical error but no exception"
+    ],
+    "answer": "C",
+    "topic": "Closures",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013455"
+  },
+  {
+    "id": 22,
+    "question": "What will be the output of the following Python code?\n\nwith open(\"sample.txt\", \"w\") as f:\n    f.write(\"Line1\\nLine2\\nLine3\")\n\nwith open(\"sample.txt\", \"r\") as f:\n    lines = f.readlines()\n\nprint(lines[0].strip())",
+    "options": [
+      "A: Logical error but no exception",
+      "B: Nothing is printed",
+      "C: An exception is raised",
+      "D: Output depends on Python version"
+    ],
+    "answer": "A",
+    "topic": "File Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013455"
+  },
+  {
+    "id": 23,
+    "question": "What will be the output of the following Python code?\n\ntry:\n    a = 10\n    b = 0\n    result = a / b\nexcept ZeroDivisionError:\n    print(\"Division by zero\")\nelse:\n    print(result)\nfinally:\n    print(\"Cleanup done\")",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: An exception is raised",
+      "C: None of the above",
+      "D: Nothing is printed"
+    ],
+    "answer": "D",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013455"
+  },
+  {
+    "id": 24,
+    "question": "What will be the output of the following Python code?\n\nclass Test:\n    def __enter__(self):\n        print(\"Enter\")\n        return \"Inside\"\n    def __exit__(self, *args):\n        print(\"Exit\")\n\nwith Test() as val:\n    print(val)",
+    "options": [
+      "A: Logical error but no exception",
+      "B: Output depends on Python version",
+      "C: Nothing is printed",
+      "D: An exception is raised"
+    ],
+    "answer": "C",
+    "topic": "Context Managers",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013455"
+  },
+  {
+    "id": 25,
+    "question": "What will be the output of the following Python code?\n\ndef factorial(n):\n    if n <= 1:\n        return 1\n    return n * factorial(n - 1)\n\nprint(factorial(3))\nprint(factorial(4))\nprint(factorial(5))",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: Only B is true",
+      "C: Nothing is printed",
+      "D: Logical error but no exception"
+    ],
+    "answer": "B",
+    "topic": "Recursion",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013455"
+  },
+  {
+    "id": 26,
+    "question": "What will be the output of the following Python code?\n\ntry:\n    a = 10\n    b = 0\n    result = a / b\nexcept ZeroDivisionError:\n    print(\"Division by zero\")\nelse:\n    print(result)\nfinally:\n    print(\"Cleanup done\")",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: None of the above",
+      "C: An exception is raised",
+      "D: Logical error but no exception"
+    ],
+    "answer": "D",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013455"
+  },
+  {
+    "id": 27,
+    "question": "What will be the output of the following Python code?\n\ndef countdown(n):\n    while n > 0:\n        yield n\n        n -= 1\n\ngen = countdown(3)\nprint(next(gen))\nprint(next(gen))",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: An exception is raised",
+      "C: Output depends on Python version",
+      "D: Nothing is printed"
+    ],
+    "answer": "C",
+    "topic": "Generators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013455"
+  },
+  {
+    "id": 28,
+    "question": "What will be the output of the following Python code?\n\ndef uppercase(func):\n    def wrapper():\n        return func().upper()\n    return wrapper\n\n@uppercase\ndef greet():\n    return \"hello\"\n\nprint(greet())",
+    "options": [
+      "A: Both A and B",
+      "B: Logical error but no exception",
+      "C: Nothing is printed",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "B",
+    "topic": "Decorators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013455"
+  },
+  {
+    "id": 29,
+    "question": "What will be the output of the following Python code?\n\ntry:\n    a = 10\n    b = 0\n    result = a / b\nexcept ZeroDivisionError:\n    print(\"Division by zero\")\nelse:\n    print(result)\nfinally:\n    print(\"Cleanup done\")",
+    "options": [
+      "A: Logical error but no exception",
+      "B: Code runs and prints correct output",
+      "C: An exception is raised",
+      "D: None of the above"
+    ],
+    "answer": "B",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013455"
+  },
+  {
+    "id": 30,
+    "question": "What will be the output of the following Python code?\n\nfrom dataclasses import dataclass\n\n@dataclass\nclass Book:\n    title: str\n    pages: int\n\nb = Book(\"Python\", 300)\nprint(b.title)\nprint(b.pages)",
+    "options": [
+      "A: Only B is true",
+      "B: An exception is raised",
+      "C: Code runs and prints correct output",
+      "D: Logical error but no exception"
+    ],
+    "answer": "D",
+    "topic": "Dataclasses",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013455"
+  },
+  {
+    "id": 31,
+    "question": "What will be the output of the following Python code?\n\ndef uppercase(func):\n    def wrapper():\n        return func().upper()\n    return wrapper\n\n@uppercase\ndef greet():\n    return \"hello\"\n\nprint(greet())",
+    "options": [
+      "A: Only B is true",
+      "B: An exception is raised",
+      "C: Code runs and prints correct output",
+      "D: Logical error but no exception"
+    ],
+    "answer": "C",
+    "topic": "Decorators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013455"
+  },
+  {
+    "id": 32,
+    "question": "What will be the output of the following Python code?\n\nfrom dataclasses import dataclass\n\n@dataclass\nclass Book:\n    title: str\n    pages: int\n\nb = Book(\"Python\", 300)\nprint(b.title)\nprint(b.pages)",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: None of the above",
+      "C: Logical error but no exception",
+      "D: Nothing is printed"
+    ],
+    "answer": "A",
+    "topic": "Dataclasses",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013455"
+  },
+  {
+    "id": 33,
+    "question": "What will be the output of the following Python code?\n\ndef factorial(n):\n    if n <= 1:\n        return 1\n    return n * factorial(n - 1)\n\nprint(factorial(3))\nprint(factorial(4))\nprint(factorial(5))",
+    "options": [
+      "A: An exception is raised",
+      "B: Only B is true",
+      "C: Logical error but no exception",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "D",
+    "topic": "Recursion",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013455"
+  },
+  {
+    "id": 34,
+    "question": "What will be the output of the following Python code?\n\ndef countdown(n):\n    while n > 0:\n        yield n\n        n -= 1\n\ngen = countdown(3)\nprint(next(gen))\nprint(next(gen))",
+    "options": [
+      "A: Nothing is printed",
+      "B: Code runs and prints correct output",
+      "C: Logical error but no exception",
+      "D: Output depends on Python version"
+    ],
+    "answer": "D",
+    "topic": "Generators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013455"
+  },
+  {
+    "id": 35,
+    "question": "What will be the output of the following Python code?\n\nclass A:\n    def __init__(self):\n        self.x = 10\n\n    def display(self):\n        print(self.x)\n\na = A()\na.display()",
+    "options": [
+      "A: Logical error but no exception",
+      "B: An exception is raised",
+      "C: Code runs and prints correct output",
+      "D: Output depends on Python version"
+    ],
+    "answer": "A",
+    "topic": "OOP",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013455"
+  },
+  {
+    "id": 36,
+    "question": "What will be the output of the following Python code?\n\ndef countdown(n):\n    while n > 0:\n        yield n\n        n -= 1\n\ngen = countdown(3)\nprint(next(gen))\nprint(next(gen))",
+    "options": [
+      "A: Logical error but no exception",
+      "B: None of the above",
+      "C: Nothing is printed",
+      "D: An exception is raised"
+    ],
+    "answer": "C",
+    "topic": "Generators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013455"
+  },
+  {
+    "id": 37,
+    "question": "What will be the output of the following Python code?\n\nclass Test:\n    def __enter__(self):\n        print(\"Enter\")\n        return \"Inside\"\n    def __exit__(self, *args):\n        print(\"Exit\")\n\nwith Test() as val:\n    print(val)",
+    "options": [
+      "A: Nothing is printed",
+      "B: None of the above",
+      "C: Logical error but no exception",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "A",
+    "topic": "Context Managers",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 38,
+    "question": "What will be the output of the following Python code?\n\nfrom dataclasses import dataclass\n\n@dataclass\nclass Book:\n    title: str\n    pages: int\n\nb = Book(\"Python\", 300)\nprint(b.title)\nprint(b.pages)",
+    "options": [
+      "A: Logical error but no exception",
+      "B: Output depends on Python version",
+      "C: Nothing is printed",
+      "D: An exception is raised"
+    ],
+    "answer": "C",
+    "topic": "Dataclasses",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 39,
+    "question": "What will be the output of the following Python code?\n\ndef countdown(n):\n    while n > 0:\n        yield n\n        n -= 1\n\ngen = countdown(3)\nprint(next(gen))\nprint(next(gen))",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: An exception is raised",
+      "C: Both A and B",
+      "D: Nothing is printed"
+    ],
+    "answer": "B",
+    "topic": "Generators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 40,
+    "question": "What will be the output of the following Python code?\n\ndef uppercase(func):\n    def wrapper():\n        return func().upper()\n    return wrapper\n\n@uppercase\ndef greet():\n    return \"hello\"\n\nprint(greet())",
+    "options": [
+      "A: Nothing is printed",
+      "B: Code runs and prints correct output",
+      "C: Logical error but no exception",
+      "D: Output depends on Python version"
+    ],
+    "answer": "C",
+    "topic": "Decorators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 41,
+    "question": "What will be the output of the following Python code?\n\ndef uppercase(func):\n    def wrapper():\n        return func().upper()\n    return wrapper\n\n@uppercase\ndef greet():\n    return \"hello\"\n\nprint(greet())",
+    "options": [
+      "A: Nothing is printed",
+      "B: Logical error but no exception",
+      "C: Only B is true",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "D",
+    "topic": "Decorators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 42,
+    "question": "What will be the output of the following Python code?\n\nwith open(\"sample.txt\", \"w\") as f:\n    f.write(\"Line1\\nLine2\\nLine3\")\n\nwith open(\"sample.txt\", \"r\") as f:\n    lines = f.readlines()\n\nprint(lines[0].strip())",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: Nothing is printed",
+      "C: Logical error but no exception",
+      "D: Output depends on Python version"
+    ],
+    "answer": "C",
+    "topic": "File Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 43,
+    "question": "What will be the output of the following Python code?\n\ntry:\n    a = 10\n    b = 0\n    result = a / b\nexcept ZeroDivisionError:\n    print(\"Division by zero\")\nelse:\n    print(result)\nfinally:\n    print(\"Cleanup done\")",
+    "options": [
+      "A: An exception is raised",
+      "B: Code runs and prints correct output",
+      "C: Nothing is printed",
+      "D: None of the above"
+    ],
+    "answer": "B",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 44,
+    "question": "What will be the output of the following Python code?\n\ndef multiplier(factor):\n    def multiply(x):\n        return x * factor\n    return multiply\n\ndouble = multiplier(2)\ntriple = multiplier(3)\nprint(double(5), triple(5))",
+    "options": [
+      "A: An exception is raised",
+      "B: Logical error but no exception",
+      "C: Output depends on Python version",
+      "D: Nothing is printed"
+    ],
+    "answer": "C",
+    "topic": "Closures",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 45,
+    "question": "What will be the output of the following Python code?\n\ntry:\n    a = 10\n    b = 0\n    result = a / b\nexcept ZeroDivisionError:\n    print(\"Division by zero\")\nelse:\n    print(result)\nfinally:\n    print(\"Cleanup done\")",
+    "options": [
+      "A: Nothing is printed",
+      "B: Logical error but no exception",
+      "C: Code runs and prints correct output",
+      "D: Output depends on Python version"
+    ],
+    "answer": "C",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 46,
+    "question": "What will be the output of the following Python code?\n\ndef multiplier(factor):\n    def multiply(x):\n        return x * factor\n    return multiply\n\ndouble = multiplier(2)\ntriple = multiplier(3)\nprint(double(5), triple(5))",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: An exception is raised",
+      "C: Logical error but no exception",
+      "D: None of the above"
+    ],
+    "answer": "D",
+    "topic": "Closures",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 47,
+    "question": "What will be the output of the following Python code?\n\nfrom dataclasses import dataclass\n\n@dataclass\nclass Book:\n    title: str\n    pages: int\n\nb = Book(\"Python\", 300)\nprint(b.title)\nprint(b.pages)",
+    "options": [
+      "A: An exception is raised",
+      "B: Code runs and prints correct output",
+      "C: Logical error but no exception",
+      "D: Only B is true"
+    ],
+    "answer": "D",
+    "topic": "Dataclasses",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 48,
+    "question": "What will be the output of the following Python code?\n\ndef factorial(n):\n    if n <= 1:\n        return 1\n    return n * factorial(n - 1)\n\nprint(factorial(3))\nprint(factorial(4))\nprint(factorial(5))",
+    "options": [
+      "A: Logical error but no exception",
+      "B: Both A and B",
+      "C: Nothing is printed",
+      "D: An exception is raised"
+    ],
+    "answer": "A",
+    "topic": "Recursion",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 49,
+    "question": "What will be the output of the following Python code?\n\nclass A:\n    def __init__(self):\n        self.x = 10\n\n    def display(self):\n        print(self.x)\n\na = A()\na.display()",
+    "options": [
+      "A: An exception is raised",
+      "B: None of the above",
+      "C: Nothing is printed",
+      "D: Logical error but no exception"
+    ],
+    "answer": "B",
+    "topic": "OOP",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 50,
+    "question": "What will be the output of the following Python code?\n\nimport re\ntext = \"Call me at 9123456789 or 8123456780\"\npattern = r\"\\b\\d{10}\\b\"\nmatches = re.findall(pattern, text)\n\nfor num in matches:\n    print(num)",
+    "options": [
+      "A: Output depends on Python version",
+      "B: Code runs and prints correct output",
+      "C: An exception is raised",
+      "D: Nothing is printed"
+    ],
+    "answer": "D",
+    "topic": "Regex",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 51,
+    "question": "What will be the output of the following Python code?\n\ndef uppercase(func):\n    def wrapper():\n        return func().upper()\n    return wrapper\n\n@uppercase\ndef greet():\n    return \"hello\"\n\nprint(greet())",
+    "options": [
+      "A: An exception is raised",
+      "B: Both A and B",
+      "C: Code runs and prints correct output",
+      "D: Logical error but no exception"
+    ],
+    "answer": "D",
+    "topic": "Decorators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 52,
+    "question": "What will be the output of the following Python code?\n\nwith open(\"sample.txt\", \"w\") as f:\n    f.write(\"Line1\\nLine2\\nLine3\")\n\nwith open(\"sample.txt\", \"r\") as f:\n    lines = f.readlines()\n\nprint(lines[0].strip())",
+    "options": [
+      "A: Logical error but no exception",
+      "B: Only B is true",
+      "C: Nothing is printed",
+      "D: An exception is raised"
+    ],
+    "answer": "B",
+    "topic": "File Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 53,
+    "question": "What will be the output of the following Python code?\n\ntry:\n    a = 10\n    b = 0\n    result = a / b\nexcept ZeroDivisionError:\n    print(\"Division by zero\")\nelse:\n    print(result)\nfinally:\n    print(\"Cleanup done\")",
+    "options": [
+      "A: Logical error but no exception",
+      "B: Nothing is printed",
+      "C: Both A and B",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "D",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 54,
+    "question": "What will be the output of the following Python code?\n\ndef uppercase(func):\n    def wrapper():\n        return func().upper()\n    return wrapper\n\n@uppercase\ndef greet():\n    return \"hello\"\n\nprint(greet())",
+    "options": [
+      "A: None of the above",
+      "B: Nothing is printed",
+      "C: Logical error but no exception",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "D",
+    "topic": "Decorators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 55,
+    "question": "What will be the output of the following Python code?\n\nclass A:\n    def __init__(self):\n        self.x = 10\n\n    def display(self):\n        print(self.x)\n\na = A()\na.display()",
+    "options": [
+      "A: An exception is raised",
+      "B: Nothing is printed",
+      "C: Only B is true",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "D",
+    "topic": "OOP",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 56,
+    "question": "What will be the output of the following Python code?\n\ndef uppercase(func):\n    def wrapper():\n        return func().upper()\n    return wrapper\n\n@uppercase\ndef greet():\n    return \"hello\"\n\nprint(greet())",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: Logical error but no exception",
+      "C: Only B is true",
+      "D: An exception is raised"
+    ],
+    "answer": "D",
+    "topic": "Decorators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 57,
+    "question": "What will be the output of the following Python code?\n\ndef multiplier(factor):\n    def multiply(x):\n        return x * factor\n    return multiply\n\ndouble = multiplier(2)\ntriple = multiplier(3)\nprint(double(5), triple(5))",
+    "options": [
+      "A: Logical error but no exception",
+      "B: Only B is true",
+      "C: An exception is raised",
+      "D: Nothing is printed"
+    ],
+    "answer": "B",
+    "topic": "Closures",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 58,
+    "question": "What will be the output of the following Python code?\n\ntry:\n    a = 10\n    b = 0\n    result = a / b\nexcept ZeroDivisionError:\n    print(\"Division by zero\")\nelse:\n    print(result)\nfinally:\n    print(\"Cleanup done\")",
+    "options": [
+      "A: Nothing is printed",
+      "B: An exception is raised",
+      "C: None of the above",
+      "D: Logical error but no exception"
+    ],
+    "answer": "B",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 59,
+    "question": "What will be the output of the following Python code?\n\nimport re\ntext = \"Call me at 9123456789 or 8123456780\"\npattern = r\"\\b\\d{10}\\b\"\nmatches = re.findall(pattern, text)\n\nfor num in matches:\n    print(num)",
+    "options": [
+      "A: Nothing is printed",
+      "B: Code runs and prints correct output",
+      "C: None of the above",
+      "D: Logical error but no exception"
+    ],
+    "answer": "B",
+    "topic": "Regex",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 60,
+    "question": "What will be the output of the following Python code?\n\nfrom dataclasses import dataclass\n\n@dataclass\nclass Book:\n    title: str\n    pages: int\n\nb = Book(\"Python\", 300)\nprint(b.title)\nprint(b.pages)",
+    "options": [
+      "A: Nothing is printed",
+      "B: Logical error but no exception",
+      "C: An exception is raised",
+      "D: Both A and B"
+    ],
+    "answer": "B",
+    "topic": "Dataclasses",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 61,
+    "question": "What will be the output of the following Python code?\n\nimport re\ntext = \"Call me at 9123456789 or 8123456780\"\npattern = r\"\\b\\d{10}\\b\"\nmatches = re.findall(pattern, text)\n\nfor num in matches:\n    print(num)",
+    "options": [
+      "A: Nothing is printed",
+      "B: Code runs and prints correct output",
+      "C: Both A and B",
+      "D: Logical error but no exception"
+    ],
+    "answer": "A",
+    "topic": "Regex",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 62,
+    "question": "What will be the output of the following Python code?\n\ndef factorial(n):\n    if n <= 1:\n        return 1\n    return n * factorial(n - 1)\n\nprint(factorial(3))\nprint(factorial(4))\nprint(factorial(5))",
+    "options": [
+      "A: Logical error but no exception",
+      "B: An exception is raised",
+      "C: Nothing is printed",
+      "D: None of the above"
+    ],
+    "answer": "D",
+    "topic": "Recursion",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 63,
+    "question": "What will be the output of the following Python code?\n\ndef factorial(n):\n    if n <= 1:\n        return 1\n    return n * factorial(n - 1)\n\nprint(factorial(3))\nprint(factorial(4))\nprint(factorial(5))",
+    "options": [
+      "A: Nothing is printed",
+      "B: Both A and B",
+      "C: An exception is raised",
+      "D: Logical error but no exception"
+    ],
+    "answer": "A",
+    "topic": "Recursion",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 64,
+    "question": "What will be the output of the following Python code?\n\ndef multiplier(factor):\n    def multiply(x):\n        return x * factor\n    return multiply\n\ndouble = multiplier(2)\ntriple = multiplier(3)\nprint(double(5), triple(5))",
+    "options": [
+      "A: Logical error but no exception",
+      "B: Nothing is printed",
+      "C: An exception is raised",
+      "D: Output depends on Python version"
+    ],
+    "answer": "A",
+    "topic": "Closures",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 65,
+    "question": "What will be the output of the following Python code?\n\nclass A:\n    def __init__(self):\n        self.x = 10\n\n    def display(self):\n        print(self.x)\n\na = A()\na.display()",
+    "options": [
+      "A: Nothing is printed",
+      "B: An exception is raised",
+      "C: Logical error but no exception",
+      "D: Only B is true"
+    ],
+    "answer": "A",
+    "topic": "OOP",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 66,
+    "question": "What will be the output of the following Python code?\n\nclass Test:\n    def __enter__(self):\n        print(\"Enter\")\n        return \"Inside\"\n    def __exit__(self, *args):\n        print(\"Exit\")\n\nwith Test() as val:\n    print(val)",
+    "options": [
+      "A: Logical error but no exception",
+      "B: Output depends on Python version",
+      "C: Code runs and prints correct output",
+      "D: Nothing is printed"
+    ],
+    "answer": "A",
+    "topic": "Context Managers",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 67,
+    "question": "What will be the output of the following Python code?\n\nclass A:\n    def __init__(self):\n        self.x = 10\n\n    def display(self):\n        print(self.x)\n\na = A()\na.display()",
+    "options": [
+      "A: Nothing is printed",
+      "B: Code runs and prints correct output",
+      "C: An exception is raised",
+      "D: Only B is true"
+    ],
+    "answer": "B",
+    "topic": "OOP",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 68,
+    "question": "What will be the output of the following Python code?\n\nfrom dataclasses import dataclass\n\n@dataclass\nclass Book:\n    title: str\n    pages: int\n\nb = Book(\"Python\", 300)\nprint(b.title)\nprint(b.pages)",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: Nothing is printed",
+      "C: Logical error but no exception",
+      "D: Output depends on Python version"
+    ],
+    "answer": "A",
+    "topic": "Dataclasses",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 69,
+    "question": "What will be the output of the following Python code?\n\nimport re\ntext = \"Call me at 9123456789 or 8123456780\"\npattern = r\"\\b\\d{10}\\b\"\nmatches = re.findall(pattern, text)\n\nfor num in matches:\n    print(num)",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: Logical error but no exception",
+      "C: None of the above",
+      "D: An exception is raised"
+    ],
+    "answer": "A",
+    "topic": "Regex",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 70,
+    "question": "What will be the output of the following Python code?\n\ndef factorial(n):\n    if n <= 1:\n        return 1\n    return n * factorial(n - 1)\n\nprint(factorial(3))\nprint(factorial(4))\nprint(factorial(5))",
+    "options": [
+      "A: Nothing is printed",
+      "B: Only B is true",
+      "C: Code runs and prints correct output",
+      "D: Logical error but no exception"
+    ],
+    "answer": "A",
+    "topic": "Recursion",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 71,
+    "question": "What will be the output of the following Python code?\n\nwith open(\"sample.txt\", \"w\") as f:\n    f.write(\"Line1\\nLine2\\nLine3\")\n\nwith open(\"sample.txt\", \"r\") as f:\n    lines = f.readlines()\n\nprint(lines[0].strip())",
+    "options": [
+      "A: Nothing is printed",
+      "B: Both A and B",
+      "C: Logical error but no exception",
+      "D: An exception is raised"
+    ],
+    "answer": "B",
+    "topic": "File Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 72,
+    "question": "What will be the output of the following Python code?\n\nfrom dataclasses import dataclass\n\n@dataclass\nclass Book:\n    title: str\n    pages: int\n\nb = Book(\"Python\", 300)\nprint(b.title)\nprint(b.pages)",
+    "options": [
+      "A: Nothing is printed",
+      "B: Logical error but no exception",
+      "C: Output depends on Python version",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "D",
+    "topic": "Dataclasses",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 73,
+    "question": "What will be the output of the following Python code?\n\ndef uppercase(func):\n    def wrapper():\n        return func().upper()\n    return wrapper\n\n@uppercase\ndef greet():\n    return \"hello\"\n\nprint(greet())",
+    "options": [
+      "A: Both A and B",
+      "B: Nothing is printed",
+      "C: Logical error but no exception",
+      "D: An exception is raised"
+    ],
+    "answer": "D",
+    "topic": "Decorators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 74,
+    "question": "What will be the output of the following Python code?\n\nwith open(\"sample.txt\", \"w\") as f:\n    f.write(\"Line1\\nLine2\\nLine3\")\n\nwith open(\"sample.txt\", \"r\") as f:\n    lines = f.readlines()\n\nprint(lines[0].strip())",
+    "options": [
+      "A: Both A and B",
+      "B: Logical error but no exception",
+      "C: An exception is raised",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "B",
+    "topic": "File Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 75,
+    "question": "What will be the output of the following Python code?\n\ndef countdown(n):\n    while n > 0:\n        yield n\n        n -= 1\n\ngen = countdown(3)\nprint(next(gen))\nprint(next(gen))",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: Nothing is printed",
+      "C: None of the above",
+      "D: An exception is raised"
+    ],
+    "answer": "B",
+    "topic": "Generators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 76,
+    "question": "What will be the output of the following Python code?\n\nclass Test:\n    def __enter__(self):\n        print(\"Enter\")\n        return \"Inside\"\n    def __exit__(self, *args):\n        print(\"Exit\")\n\nwith Test() as val:\n    print(val)",
+    "options": [
+      "A: Nothing is printed",
+      "B: Only B is true",
+      "C: An exception is raised",
+      "D: Logical error but no exception"
+    ],
+    "answer": "D",
+    "topic": "Context Managers",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 77,
+    "question": "What will be the output of the following Python code?\n\nclass A:\n    def __init__(self):\n        self.x = 10\n\n    def display(self):\n        print(self.x)\n\na = A()\na.display()",
+    "options": [
+      "A: Both A and B",
+      "B: Nothing is printed",
+      "C: Logical error but no exception",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "C",
+    "topic": "OOP",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 78,
+    "question": "What will be the output of the following Python code?\n\nwith open(\"sample.txt\", \"w\") as f:\n    f.write(\"Line1\\nLine2\\nLine3\")\n\nwith open(\"sample.txt\", \"r\") as f:\n    lines = f.readlines()\n\nprint(lines[0].strip())",
+    "options": [
+      "A: Nothing is printed",
+      "B: Output depends on Python version",
+      "C: Code runs and prints correct output",
+      "D: An exception is raised"
+    ],
+    "answer": "D",
+    "topic": "File Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 79,
+    "question": "What will be the output of the following Python code?\n\ntry:\n    a = 10\n    b = 0\n    result = a / b\nexcept ZeroDivisionError:\n    print(\"Division by zero\")\nelse:\n    print(result)\nfinally:\n    print(\"Cleanup done\")",
+    "options": [
+      "A: None of the above",
+      "B: Logical error but no exception",
+      "C: Code runs and prints correct output",
+      "D: Nothing is printed"
+    ],
+    "answer": "C",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 80,
+    "question": "What will be the output of the following Python code?\n\ndef countdown(n):\n    while n > 0:\n        yield n\n        n -= 1\n\ngen = countdown(3)\nprint(next(gen))\nprint(next(gen))",
+    "options": [
+      "A: Both A and B",
+      "B: An exception is raised",
+      "C: Code runs and prints correct output",
+      "D: Nothing is printed"
+    ],
+    "answer": "C",
+    "topic": "Generators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 81,
+    "question": "What will be the output of the following Python code?\n\nclass A:\n    def __init__(self):\n        self.x = 10\n\n    def display(self):\n        print(self.x)\n\na = A()\na.display()",
+    "options": [
+      "A: Nothing is printed",
+      "B: Output depends on Python version",
+      "C: Logical error but no exception",
+      "D: An exception is raised"
+    ],
+    "answer": "C",
+    "topic": "OOP",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 82,
+    "question": "What will be the output of the following Python code?\n\nimport re\ntext = \"Call me at 9123456789 or 8123456780\"\npattern = r\"\\b\\d{10}\\b\"\nmatches = re.findall(pattern, text)\n\nfor num in matches:\n    print(num)",
+    "options": [
+      "A: An exception is raised",
+      "B: Only B is true",
+      "C: Logical error but no exception",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "B",
+    "topic": "Regex",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 83,
+    "question": "What will be the output of the following Python code?\n\ntry:\n    a = 10\n    b = 0\n    result = a / b\nexcept ZeroDivisionError:\n    print(\"Division by zero\")\nelse:\n    print(result)\nfinally:\n    print(\"Cleanup done\")",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: An exception is raised",
+      "C: Logical error but no exception",
+      "D: None of the above"
+    ],
+    "answer": "A",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 84,
+    "question": "What will be the output of the following Python code?\n\ndef factorial(n):\n    if n <= 1:\n        return 1\n    return n * factorial(n - 1)\n\nprint(factorial(3))\nprint(factorial(4))\nprint(factorial(5))",
+    "options": [
+      "A: An exception is raised",
+      "B: Nothing is printed",
+      "C: Code runs and prints correct output",
+      "D: Both A and B"
+    ],
+    "answer": "B",
+    "topic": "Recursion",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 85,
+    "question": "What will be the output of the following Python code?\n\nimport re\ntext = \"Call me at 9123456789 or 8123456780\"\npattern = r\"\\b\\d{10}\\b\"\nmatches = re.findall(pattern, text)\n\nfor num in matches:\n    print(num)",
+    "options": [
+      "A: An exception is raised",
+      "B: Output depends on Python version",
+      "C: Code runs and prints correct output",
+      "D: Logical error but no exception"
+    ],
+    "answer": "B",
+    "topic": "Regex",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 86,
+    "question": "What will be the output of the following Python code?\n\ndef countdown(n):\n    while n > 0:\n        yield n\n        n -= 1\n\ngen = countdown(3)\nprint(next(gen))\nprint(next(gen))",
+    "options": [
+      "A: Output depends on Python version",
+      "B: Logical error but no exception",
+      "C: Code runs and prints correct output",
+      "D: Nothing is printed"
+    ],
+    "answer": "A",
+    "topic": "Generators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 87,
+    "question": "What will be the output of the following Python code?\n\nclass A:\n    def __init__(self):\n        self.x = 10\n\n    def display(self):\n        print(self.x)\n\na = A()\na.display()",
+    "options": [
+      "A: Logical error but no exception",
+      "B: Nothing is printed",
+      "C: Code runs and prints correct output",
+      "D: Both A and B"
+    ],
+    "answer": "B",
+    "topic": "OOP",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 88,
+    "question": "What will be the output of the following Python code?\n\nimport re\ntext = \"Call me at 9123456789 or 8123456780\"\npattern = r\"\\b\\d{10}\\b\"\nmatches = re.findall(pattern, text)\n\nfor num in matches:\n    print(num)",
+    "options": [
+      "A: Nothing is printed",
+      "B: Code runs and prints correct output",
+      "C: Output depends on Python version",
+      "D: An exception is raised"
+    ],
+    "answer": "C",
+    "topic": "Regex",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 89,
+    "question": "What will be the output of the following Python code?\n\ndef countdown(n):\n    while n > 0:\n        yield n\n        n -= 1\n\ngen = countdown(3)\nprint(next(gen))\nprint(next(gen))",
+    "options": [
+      "A: An exception is raised",
+      "B: None of the above",
+      "C: Nothing is printed",
+      "D: Logical error but no exception"
+    ],
+    "answer": "B",
+    "topic": "Generators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 90,
+    "question": "What will be the output of the following Python code?\n\ndef uppercase(func):\n    def wrapper():\n        return func().upper()\n    return wrapper\n\n@uppercase\ndef greet():\n    return \"hello\"\n\nprint(greet())",
+    "options": [
+      "A: An exception is raised",
+      "B: Logical error but no exception",
+      "C: Code runs and prints correct output",
+      "D: Only B is true"
+    ],
+    "answer": "A",
+    "topic": "Decorators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 91,
+    "question": "What will be the output of the following Python code?\n\ndef factorial(n):\n    if n <= 1:\n        return 1\n    return n * factorial(n - 1)\n\nprint(factorial(3))\nprint(factorial(4))\nprint(factorial(5))",
+    "options": [
+      "A: Nothing is printed",
+      "B: Code runs and prints correct output",
+      "C: An exception is raised",
+      "D: None of the above"
+    ],
+    "answer": "D",
+    "topic": "Recursion",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 92,
+    "question": "What will be the output of the following Python code?\n\ndef uppercase(func):\n    def wrapper():\n        return func().upper()\n    return wrapper\n\n@uppercase\ndef greet():\n    return \"hello\"\n\nprint(greet())",
+    "options": [
+      "A: An exception is raised",
+      "B: Nothing is printed",
+      "C: Code runs and prints correct output",
+      "D: Both A and B"
+    ],
+    "answer": "A",
+    "topic": "Decorators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 93,
+    "question": "What will be the output of the following Python code?\n\ndef uppercase(func):\n    def wrapper():\n        return func().upper()\n    return wrapper\n\n@uppercase\ndef greet():\n    return \"hello\"\n\nprint(greet())",
+    "options": [
+      "A: Logical error but no exception",
+      "B: Only B is true",
+      "C: An exception is raised",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "D",
+    "topic": "Decorators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 94,
+    "question": "What will be the output of the following Python code?\n\nimport re\ntext = \"Call me at 9123456789 or 8123456780\"\npattern = r\"\\b\\d{10}\\b\"\nmatches = re.findall(pattern, text)\n\nfor num in matches:\n    print(num)",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: None of the above",
+      "C: Nothing is printed",
+      "D: An exception is raised"
+    ],
+    "answer": "C",
+    "topic": "Regex",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 95,
+    "question": "What will be the output of the following Python code?\n\ndef uppercase(func):\n    def wrapper():\n        return func().upper()\n    return wrapper\n\n@uppercase\ndef greet():\n    return \"hello\"\n\nprint(greet())",
+    "options": [
+      "A: Logical error but no exception",
+      "B: Nothing is printed",
+      "C: An exception is raised",
+      "D: None of the above"
+    ],
+    "answer": "D",
+    "topic": "Decorators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 96,
+    "question": "What will be the output of the following Python code?\n\nclass A:\n    def __init__(self):\n        self.x = 10\n\n    def display(self):\n        print(self.x)\n\na = A()\na.display()",
+    "options": [
+      "A: Only B is true",
+      "B: Nothing is printed",
+      "C: An exception is raised",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "B",
+    "topic": "OOP",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 97,
+    "question": "What will be the output of the following Python code?\n\nimport re\ntext = \"Call me at 9123456789 or 8123456780\"\npattern = r\"\\b\\d{10}\\b\"\nmatches = re.findall(pattern, text)\n\nfor num in matches:\n    print(num)",
+    "options": [
+      "A: Nothing is printed",
+      "B: An exception is raised",
+      "C: Only B is true",
+      "D: Logical error but no exception"
+    ],
+    "answer": "C",
+    "topic": "Regex",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 98,
+    "question": "What will be the output of the following Python code?\n\nfrom dataclasses import dataclass\n\n@dataclass\nclass Book:\n    title: str\n    pages: int\n\nb = Book(\"Python\", 300)\nprint(b.title)\nprint(b.pages)",
+    "options": [
+      "A: An exception is raised",
+      "B: Nothing is printed",
+      "C: Code runs and prints correct output",
+      "D: Both A and B"
+    ],
+    "answer": "D",
+    "topic": "Dataclasses",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 99,
+    "question": "What will be the output of the following Python code?\n\nclass Test:\n    def __enter__(self):\n        print(\"Enter\")\n        return \"Inside\"\n    def __exit__(self, *args):\n        print(\"Exit\")\n\nwith Test() as val:\n    print(val)",
+    "options": [
+      "A: Only B is true",
+      "B: An exception is raised",
+      "C: Logical error but no exception",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "D",
+    "topic": "Context Managers",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 100,
+    "question": "What will be the output of the following Python code?\n\nclass A:\n    def __init__(self):\n        self.x = 10\n\n    def display(self):\n        print(self.x)\n\na = A()\na.display()",
+    "options": [
+      "A: An exception is raised",
+      "B: Both A and B",
+      "C: Code runs and prints correct output",
+      "D: Logical error but no exception"
+    ],
+    "answer": "B",
+    "topic": "OOP",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 101,
+    "question": "What will be the output of the following Python code?\n\ndef uppercase(func):\n    def wrapper():\n        return func().upper()\n    return wrapper\n\n@uppercase\ndef greet():\n    return \"hello\"\n\nprint(greet())",
+    "options": [
+      "A: Only B is true",
+      "B: An exception is raised",
+      "C: Logical error but no exception",
+      "D: Nothing is printed"
+    ],
+    "answer": "D",
+    "topic": "Decorators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 102,
+    "question": "What will be the output of the following Python code?\n\nfrom dataclasses import dataclass\n\n@dataclass\nclass Book:\n    title: str\n    pages: int\n\nb = Book(\"Python\", 300)\nprint(b.title)\nprint(b.pages)",
+    "options": [
+      "A: Logical error but no exception",
+      "B: An exception is raised",
+      "C: None of the above",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "D",
+    "topic": "Dataclasses",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 103,
+    "question": "What will be the output of the following Python code?\n\nwith open(\"sample.txt\", \"w\") as f:\n    f.write(\"Line1\\nLine2\\nLine3\")\n\nwith open(\"sample.txt\", \"r\") as f:\n    lines = f.readlines()\n\nprint(lines[0].strip())",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: Only B is true",
+      "C: Nothing is printed",
+      "D: Logical error but no exception"
+    ],
+    "answer": "D",
+    "topic": "File Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 104,
+    "question": "What will be the output of the following Python code?\n\nfrom dataclasses import dataclass\n\n@dataclass\nclass Book:\n    title: str\n    pages: int\n\nb = Book(\"Python\", 300)\nprint(b.title)\nprint(b.pages)",
+    "options": [
+      "A: Only B is true",
+      "B: Code runs and prints correct output",
+      "C: An exception is raised",
+      "D: Nothing is printed"
+    ],
+    "answer": "C",
+    "topic": "Dataclasses",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 105,
+    "question": "What will be the output of the following Python code?\n\nimport re\ntext = \"Call me at 9123456789 or 8123456780\"\npattern = r\"\\b\\d{10}\\b\"\nmatches = re.findall(pattern, text)\n\nfor num in matches:\n    print(num)",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: Only B is true",
+      "C: Logical error but no exception",
+      "D: An exception is raised"
+    ],
+    "answer": "A",
+    "topic": "Regex",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 106,
+    "question": "What will be the output of the following Python code?\n\ndef factorial(n):\n    if n <= 1:\n        return 1\n    return n * factorial(n - 1)\n\nprint(factorial(3))\nprint(factorial(4))\nprint(factorial(5))",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: An exception is raised",
+      "C: Nothing is printed",
+      "D: None of the above"
+    ],
+    "answer": "D",
+    "topic": "Recursion",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 107,
+    "question": "What will be the output of the following Python code?\n\nclass A:\n    def __init__(self):\n        self.x = 10\n\n    def display(self):\n        print(self.x)\n\na = A()\na.display()",
+    "options": [
+      "A: Logical error but no exception",
+      "B: Only B is true",
+      "C: An exception is raised",
+      "D: Nothing is printed"
+    ],
+    "answer": "D",
+    "topic": "OOP",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 108,
+    "question": "What will be the output of the following Python code?\n\ndef uppercase(func):\n    def wrapper():\n        return func().upper()\n    return wrapper\n\n@uppercase\ndef greet():\n    return \"hello\"\n\nprint(greet())",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: Both A and B",
+      "C: An exception is raised",
+      "D: Logical error but no exception"
+    ],
+    "answer": "B",
+    "topic": "Decorators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 109,
+    "question": "What will be the output of the following Python code?\n\nimport re\ntext = \"Call me at 9123456789 or 8123456780\"\npattern = r\"\\b\\d{10}\\b\"\nmatches = re.findall(pattern, text)\n\nfor num in matches:\n    print(num)",
+    "options": [
+      "A: Nothing is printed",
+      "B: An exception is raised",
+      "C: Code runs and prints correct output",
+      "D: None of the above"
+    ],
+    "answer": "C",
+    "topic": "Regex",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 110,
+    "question": "What will be the output of the following Python code?\n\ndef factorial(n):\n    if n <= 1:\n        return 1\n    return n * factorial(n - 1)\n\nprint(factorial(3))\nprint(factorial(4))\nprint(factorial(5))",
+    "options": [
+      "A: None of the above",
+      "B: An exception is raised",
+      "C: Nothing is printed",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "D",
+    "topic": "Recursion",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 111,
+    "question": "What will be the output of the following Python code?\n\nclass A:\n    def __init__(self):\n        self.x = 10\n\n    def display(self):\n        print(self.x)\n\na = A()\na.display()",
+    "options": [
+      "A: An exception is raised",
+      "B: Both A and B",
+      "C: Logical error but no exception",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "C",
+    "topic": "OOP",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 112,
+    "question": "What will be the output of the following Python code?\n\ndef multiplier(factor):\n    def multiply(x):\n        return x * factor\n    return multiply\n\ndouble = multiplier(2)\ntriple = multiplier(3)\nprint(double(5), triple(5))",
+    "options": [
+      "A: Both A and B",
+      "B: Code runs and prints correct output",
+      "C: Logical error but no exception",
+      "D: An exception is raised"
+    ],
+    "answer": "A",
+    "topic": "Closures",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 113,
+    "question": "What will be the output of the following Python code?\n\ntry:\n    a = 10\n    b = 0\n    result = a / b\nexcept ZeroDivisionError:\n    print(\"Division by zero\")\nelse:\n    print(result)\nfinally:\n    print(\"Cleanup done\")",
+    "options": [
+      "A: Both A and B",
+      "B: Logical error but no exception",
+      "C: An exception is raised",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "A",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 114,
+    "question": "What will be the output of the following Python code?\n\nimport re\ntext = \"Call me at 9123456789 or 8123456780\"\npattern = r\"\\b\\d{10}\\b\"\nmatches = re.findall(pattern, text)\n\nfor num in matches:\n    print(num)",
+    "options": [
+      "A: Logical error but no exception",
+      "B: Code runs and prints correct output",
+      "C: An exception is raised",
+      "D: Only B is true"
+    ],
+    "answer": "A",
+    "topic": "Regex",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 115,
+    "question": "What will be the output of the following Python code?\n\ndef uppercase(func):\n    def wrapper():\n        return func().upper()\n    return wrapper\n\n@uppercase\ndef greet():\n    return \"hello\"\n\nprint(greet())",
+    "options": [
+      "A: An exception is raised",
+      "B: Nothing is printed",
+      "C: Code runs and prints correct output",
+      "D: None of the above"
+    ],
+    "answer": "D",
+    "topic": "Decorators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 116,
+    "question": "What will be the output of the following Python code?\n\nclass Test:\n    def __enter__(self):\n        print(\"Enter\")\n        return \"Inside\"\n    def __exit__(self, *args):\n        print(\"Exit\")\n\nwith Test() as val:\n    print(val)",
+    "options": [
+      "A: Logical error but no exception",
+      "B: Both A and B",
+      "C: An exception is raised",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "D",
+    "topic": "Context Managers",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 117,
+    "question": "What will be the output of the following Python code?\n\ndef factorial(n):\n    if n <= 1:\n        return 1\n    return n * factorial(n - 1)\n\nprint(factorial(3))\nprint(factorial(4))\nprint(factorial(5))",
+    "options": [
+      "A: Nothing is printed",
+      "B: Logical error but no exception",
+      "C: Code runs and prints correct output",
+      "D: Only B is true"
+    ],
+    "answer": "C",
+    "topic": "Recursion",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 118,
+    "question": "What will be the output of the following Python code?\n\nimport re\ntext = \"Call me at 9123456789 or 8123456780\"\npattern = r\"\\b\\d{10}\\b\"\nmatches = re.findall(pattern, text)\n\nfor num in matches:\n    print(num)",
+    "options": [
+      "A: Both A and B",
+      "B: Nothing is printed",
+      "C: Code runs and prints correct output",
+      "D: An exception is raised"
+    ],
+    "answer": "D",
+    "topic": "Regex",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 119,
+    "question": "What will be the output of the following Python code?\n\ndef multiplier(factor):\n    def multiply(x):\n        return x * factor\n    return multiply\n\ndouble = multiplier(2)\ntriple = multiplier(3)\nprint(double(5), triple(5))",
+    "options": [
+      "A: Both A and B",
+      "B: Code runs and prints correct output",
+      "C: Logical error but no exception",
+      "D: An exception is raised"
+    ],
+    "answer": "C",
+    "topic": "Closures",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 120,
+    "question": "What will be the output of the following Python code?\n\ndef uppercase(func):\n    def wrapper():\n        return func().upper()\n    return wrapper\n\n@uppercase\ndef greet():\n    return \"hello\"\n\nprint(greet())",
+    "options": [
+      "A: Nothing is printed",
+      "B: None of the above",
+      "C: An exception is raised",
+      "D: Logical error but no exception"
+    ],
+    "answer": "C",
+    "topic": "Decorators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 121,
+    "question": "What will be the output of the following Python code?\n\nfrom dataclasses import dataclass\n\n@dataclass\nclass Book:\n    title: str\n    pages: int\n\nb = Book(\"Python\", 300)\nprint(b.title)\nprint(b.pages)",
+    "options": [
+      "A: Nothing is printed",
+      "B: Code runs and prints correct output",
+      "C: Logical error but no exception",
+      "D: Both A and B"
+    ],
+    "answer": "B",
+    "topic": "Dataclasses",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 122,
+    "question": "What will be the output of the following Python code?\n\nclass A:\n    def __init__(self):\n        self.x = 10\n\n    def display(self):\n        print(self.x)\n\na = A()\na.display()",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: Nothing is printed",
+      "C: An exception is raised",
+      "D: None of the above"
+    ],
+    "answer": "B",
+    "topic": "OOP",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 123,
+    "question": "What will be the output of the following Python code?\n\ndef uppercase(func):\n    def wrapper():\n        return func().upper()\n    return wrapper\n\n@uppercase\ndef greet():\n    return \"hello\"\n\nprint(greet())",
+    "options": [
+      "A: Logical error but no exception",
+      "B: None of the above",
+      "C: An exception is raised",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "D",
+    "topic": "Decorators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 124,
+    "question": "What will be the output of the following Python code?\n\nclass A:\n    def __init__(self):\n        self.x = 10\n\n    def display(self):\n        print(self.x)\n\na = A()\na.display()",
+    "options": [
+      "A: Logical error but no exception",
+      "B: An exception is raised",
+      "C: Output depends on Python version",
+      "D: Nothing is printed"
+    ],
+    "answer": "B",
+    "topic": "OOP",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 125,
+    "question": "What will be the output of the following Python code?\n\nimport re\ntext = \"Call me at 9123456789 or 8123456780\"\npattern = r\"\\b\\d{10}\\b\"\nmatches = re.findall(pattern, text)\n\nfor num in matches:\n    print(num)",
+    "options": [
+      "A: None of the above",
+      "B: An exception is raised",
+      "C: Code runs and prints correct output",
+      "D: Nothing is printed"
+    ],
+    "answer": "B",
+    "topic": "Regex",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 126,
+    "question": "What will be the output of the following Python code?\n\ndef multiplier(factor):\n    def multiply(x):\n        return x * factor\n    return multiply\n\ndouble = multiplier(2)\ntriple = multiplier(3)\nprint(double(5), triple(5))",
+    "options": [
+      "A: Logical error but no exception",
+      "B: Code runs and prints correct output",
+      "C: An exception is raised",
+      "D: Both A and B"
+    ],
+    "answer": "C",
+    "topic": "Closures",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 127,
+    "question": "What will be the output of the following Python code?\n\ndef factorial(n):\n    if n <= 1:\n        return 1\n    return n * factorial(n - 1)\n\nprint(factorial(3))\nprint(factorial(4))\nprint(factorial(5))",
+    "options": [
+      "A: Only B is true",
+      "B: Logical error but no exception",
+      "C: Code runs and prints correct output",
+      "D: Nothing is printed"
+    ],
+    "answer": "B",
+    "topic": "Recursion",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 128,
+    "question": "What will be the output of the following Python code?\n\ndef factorial(n):\n    if n <= 1:\n        return 1\n    return n * factorial(n - 1)\n\nprint(factorial(3))\nprint(factorial(4))\nprint(factorial(5))",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: An exception is raised",
+      "C: Output depends on Python version",
+      "D: Logical error but no exception"
+    ],
+    "answer": "B",
+    "topic": "Recursion",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 129,
+    "question": "What will be the output of the following Python code?\n\ndef countdown(n):\n    while n > 0:\n        yield n\n        n -= 1\n\ngen = countdown(3)\nprint(next(gen))\nprint(next(gen))",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: Output depends on Python version",
+      "C: Nothing is printed",
+      "D: Logical error but no exception"
+    ],
+    "answer": "A",
+    "topic": "Generators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 130,
+    "question": "What will be the output of the following Python code?\n\ndef uppercase(func):\n    def wrapper():\n        return func().upper()\n    return wrapper\n\n@uppercase\ndef greet():\n    return \"hello\"\n\nprint(greet())",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: Only B is true",
+      "C: Nothing is printed",
+      "D: Logical error but no exception"
+    ],
+    "answer": "D",
+    "topic": "Decorators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 131,
+    "question": "What will be the output of the following Python code?\n\ndef multiplier(factor):\n    def multiply(x):\n        return x * factor\n    return multiply\n\ndouble = multiplier(2)\ntriple = multiplier(3)\nprint(double(5), triple(5))",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: Logical error but no exception",
+      "C: An exception is raised",
+      "D: Only B is true"
+    ],
+    "answer": "C",
+    "topic": "Closures",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 132,
+    "question": "What will be the output of the following Python code?\n\ntry:\n    a = 10\n    b = 0\n    result = a / b\nexcept ZeroDivisionError:\n    print(\"Division by zero\")\nelse:\n    print(result)\nfinally:\n    print(\"Cleanup done\")",
+    "options": [
+      "A: An exception is raised",
+      "B: Only B is true",
+      "C: Logical error but no exception",
+      "D: Nothing is printed"
+    ],
+    "answer": "A",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 133,
+    "question": "What will be the output of the following Python code?\n\ndef factorial(n):\n    if n <= 1:\n        return 1\n    return n * factorial(n - 1)\n\nprint(factorial(3))\nprint(factorial(4))\nprint(factorial(5))",
+    "options": [
+      "A: Only B is true",
+      "B: Nothing is printed",
+      "C: An exception is raised",
+      "D: Logical error but no exception"
+    ],
+    "answer": "C",
+    "topic": "Recursion",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 134,
+    "question": "What will be the output of the following Python code?\n\ndef factorial(n):\n    if n <= 1:\n        return 1\n    return n * factorial(n - 1)\n\nprint(factorial(3))\nprint(factorial(4))\nprint(factorial(5))",
+    "options": [
+      "A: Output depends on Python version",
+      "B: Logical error but no exception",
+      "C: An exception is raised",
+      "D: Nothing is printed"
+    ],
+    "answer": "A",
+    "topic": "Recursion",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 135,
+    "question": "What will be the output of the following Python code?\n\nfrom dataclasses import dataclass\n\n@dataclass\nclass Book:\n    title: str\n    pages: int\n\nb = Book(\"Python\", 300)\nprint(b.title)\nprint(b.pages)",
+    "options": [
+      "A: Logical error but no exception",
+      "B: Code runs and prints correct output",
+      "C: Nothing is printed",
+      "D: Only B is true"
+    ],
+    "answer": "D",
+    "topic": "Dataclasses",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 136,
+    "question": "What will be the output of the following Python code?\n\ndef multiplier(factor):\n    def multiply(x):\n        return x * factor\n    return multiply\n\ndouble = multiplier(2)\ntriple = multiplier(3)\nprint(double(5), triple(5))",
+    "options": [
+      "A: Nothing is printed",
+      "B: An exception is raised",
+      "C: Code runs and prints correct output",
+      "D: Output depends on Python version"
+    ],
+    "answer": "C",
+    "topic": "Closures",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 137,
+    "question": "What will be the output of the following Python code?\n\ndef countdown(n):\n    while n > 0:\n        yield n\n        n -= 1\n\ngen = countdown(3)\nprint(next(gen))\nprint(next(gen))",
+    "options": [
+      "A: An exception is raised",
+      "B: Code runs and prints correct output",
+      "C: Both A and B",
+      "D: Nothing is printed"
+    ],
+    "answer": "A",
+    "topic": "Generators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.013965"
+  },
+  {
+    "id": 138,
+    "question": "What will be the output of the following Python code?\n\ndef countdown(n):\n    while n > 0:\n        yield n\n        n -= 1\n\ngen = countdown(3)\nprint(next(gen))\nprint(next(gen))",
+    "options": [
+      "A: Nothing is printed",
+      "B: An exception is raised",
+      "C: Only B is true",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "C",
+    "topic": "Generators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 139,
+    "question": "What will be the output of the following Python code?\n\ntry:\n    a = 10\n    b = 0\n    result = a / b\nexcept ZeroDivisionError:\n    print(\"Division by zero\")\nelse:\n    print(result)\nfinally:\n    print(\"Cleanup done\")",
+    "options": [
+      "A: Nothing is printed",
+      "B: An exception is raised",
+      "C: Both A and B",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "B",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 140,
+    "question": "What will be the output of the following Python code?\n\nimport re\ntext = \"Call me at 9123456789 or 8123456780\"\npattern = r\"\\b\\d{10}\\b\"\nmatches = re.findall(pattern, text)\n\nfor num in matches:\n    print(num)",
+    "options": [
+      "A: Nothing is printed",
+      "B: Logical error but no exception",
+      "C: Output depends on Python version",
+      "D: An exception is raised"
+    ],
+    "answer": "D",
+    "topic": "Regex",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 141,
+    "question": "What will be the output of the following Python code?\n\nimport re\ntext = \"Call me at 9123456789 or 8123456780\"\npattern = r\"\\b\\d{10}\\b\"\nmatches = re.findall(pattern, text)\n\nfor num in matches:\n    print(num)",
+    "options": [
+      "A: Logical error but no exception",
+      "B: An exception is raised",
+      "C: Only B is true",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "C",
+    "topic": "Regex",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 142,
+    "question": "What will be the output of the following Python code?\n\ndef countdown(n):\n    while n > 0:\n        yield n\n        n -= 1\n\ngen = countdown(3)\nprint(next(gen))\nprint(next(gen))",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: Nothing is printed",
+      "C: Output depends on Python version",
+      "D: An exception is raised"
+    ],
+    "answer": "D",
+    "topic": "Generators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 143,
+    "question": "What will be the output of the following Python code?\n\ndef uppercase(func):\n    def wrapper():\n        return func().upper()\n    return wrapper\n\n@uppercase\ndef greet():\n    return \"hello\"\n\nprint(greet())",
+    "options": [
+      "A: Both A and B",
+      "B: Nothing is printed",
+      "C: Logical error but no exception",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "A",
+    "topic": "Decorators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 144,
+    "question": "What will be the output of the following Python code?\n\ndef uppercase(func):\n    def wrapper():\n        return func().upper()\n    return wrapper\n\n@uppercase\ndef greet():\n    return \"hello\"\n\nprint(greet())",
+    "options": [
+      "A: Logical error but no exception",
+      "B: Code runs and prints correct output",
+      "C: Only B is true",
+      "D: Nothing is printed"
+    ],
+    "answer": "C",
+    "topic": "Decorators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 145,
+    "question": "What will be the output of the following Python code?\n\nimport re\ntext = \"Call me at 9123456789 or 8123456780\"\npattern = r\"\\b\\d{10}\\b\"\nmatches = re.findall(pattern, text)\n\nfor num in matches:\n    print(num)",
+    "options": [
+      "A: Logical error but no exception",
+      "B: Output depends on Python version",
+      "C: Nothing is printed",
+      "D: An exception is raised"
+    ],
+    "answer": "D",
+    "topic": "Regex",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 146,
+    "question": "What will be the output of the following Python code?\n\ndef countdown(n):\n    while n > 0:\n        yield n\n        n -= 1\n\ngen = countdown(3)\nprint(next(gen))\nprint(next(gen))",
+    "options": [
+      "A: Both A and B",
+      "B: Nothing is printed",
+      "C: Logical error but no exception",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "B",
+    "topic": "Generators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 147,
+    "question": "What will be the output of the following Python code?\n\nclass A:\n    def __init__(self):\n        self.x = 10\n\n    def display(self):\n        print(self.x)\n\na = A()\na.display()",
+    "options": [
+      "A: Nothing is printed",
+      "B: An exception is raised",
+      "C: Code runs and prints correct output",
+      "D: Both A and B"
+    ],
+    "answer": "C",
+    "topic": "OOP",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 148,
+    "question": "What will be the output of the following Python code?\n\ndef factorial(n):\n    if n <= 1:\n        return 1\n    return n * factorial(n - 1)\n\nprint(factorial(3))\nprint(factorial(4))\nprint(factorial(5))",
+    "options": [
+      "A: Logical error but no exception",
+      "B: Code runs and prints correct output",
+      "C: None of the above",
+      "D: An exception is raised"
+    ],
+    "answer": "B",
+    "topic": "Recursion",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 149,
+    "question": "What will be the output of the following Python code?\n\ntry:\n    a = 10\n    b = 0\n    result = a / b\nexcept ZeroDivisionError:\n    print(\"Division by zero\")\nelse:\n    print(result)\nfinally:\n    print(\"Cleanup done\")",
+    "options": [
+      "A: None of the above",
+      "B: Code runs and prints correct output",
+      "C: Logical error but no exception",
+      "D: An exception is raised"
+    ],
+    "answer": "B",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 150,
+    "question": "What will be the output of the following Python code?\n\nclass Test:\n    def __enter__(self):\n        print(\"Enter\")\n        return \"Inside\"\n    def __exit__(self, *args):\n        print(\"Exit\")\n\nwith Test() as val:\n    print(val)",
+    "options": [
+      "A: An exception is raised",
+      "B: Logical error but no exception",
+      "C: Only B is true",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "C",
+    "topic": "Context Managers",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 151,
+    "question": "What will be the output of the following Python code?\n\nclass Test:\n    def __enter__(self):\n        print(\"Enter\")\n        return \"Inside\"\n    def __exit__(self, *args):\n        print(\"Exit\")\n\nwith Test() as val:\n    print(val)",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: Both A and B",
+      "C: An exception is raised",
+      "D: Nothing is printed"
+    ],
+    "answer": "B",
+    "topic": "Context Managers",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 152,
+    "question": "What will be the output of the following Python code?\n\nwith open(\"sample.txt\", \"w\") as f:\n    f.write(\"Line1\\nLine2\\nLine3\")\n\nwith open(\"sample.txt\", \"r\") as f:\n    lines = f.readlines()\n\nprint(lines[0].strip())",
+    "options": [
+      "A: Only B is true",
+      "B: Code runs and prints correct output",
+      "C: An exception is raised",
+      "D: Nothing is printed"
+    ],
+    "answer": "B",
+    "topic": "File Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 153,
+    "question": "What will be the output of the following Python code?\n\nimport re\ntext = \"Call me at 9123456789 or 8123456780\"\npattern = r\"\\b\\d{10}\\b\"\nmatches = re.findall(pattern, text)\n\nfor num in matches:\n    print(num)",
+    "options": [
+      "A: Only B is true",
+      "B: Nothing is printed",
+      "C: Code runs and prints correct output",
+      "D: An exception is raised"
+    ],
+    "answer": "D",
+    "topic": "Regex",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 154,
+    "question": "What will be the output of the following Python code?\n\nclass A:\n    def __init__(self):\n        self.x = 10\n\n    def display(self):\n        print(self.x)\n\na = A()\na.display()",
+    "options": [
+      "A: An exception is raised",
+      "B: None of the above",
+      "C: Logical error but no exception",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "A",
+    "topic": "OOP",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 155,
+    "question": "What will be the output of the following Python code?\n\nclass Test:\n    def __enter__(self):\n        print(\"Enter\")\n        return \"Inside\"\n    def __exit__(self, *args):\n        print(\"Exit\")\n\nwith Test() as val:\n    print(val)",
+    "options": [
+      "A: Logical error but no exception",
+      "B: Only B is true",
+      "C: An exception is raised",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "C",
+    "topic": "Context Managers",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 156,
+    "question": "What will be the output of the following Python code?\n\ndef countdown(n):\n    while n > 0:\n        yield n\n        n -= 1\n\ngen = countdown(3)\nprint(next(gen))\nprint(next(gen))",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: Nothing is printed",
+      "C: Logical error but no exception",
+      "D: None of the above"
+    ],
+    "answer": "C",
+    "topic": "Generators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 157,
+    "question": "What will be the output of the following Python code?\n\nimport re\ntext = \"Call me at 9123456789 or 8123456780\"\npattern = r\"\\b\\d{10}\\b\"\nmatches = re.findall(pattern, text)\n\nfor num in matches:\n    print(num)",
+    "options": [
+      "A: Logical error but no exception",
+      "B: None of the above",
+      "C: An exception is raised",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "B",
+    "topic": "Regex",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 158,
+    "question": "What will be the output of the following Python code?\n\nwith open(\"sample.txt\", \"w\") as f:\n    f.write(\"Line1\\nLine2\\nLine3\")\n\nwith open(\"sample.txt\", \"r\") as f:\n    lines = f.readlines()\n\nprint(lines[0].strip())",
+    "options": [
+      "A: Nothing is printed",
+      "B: Code runs and prints correct output",
+      "C: An exception is raised",
+      "D: Output depends on Python version"
+    ],
+    "answer": "C",
+    "topic": "File Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 159,
+    "question": "What will be the output of the following Python code?\n\ndef multiplier(factor):\n    def multiply(x):\n        return x * factor\n    return multiply\n\ndouble = multiplier(2)\ntriple = multiplier(3)\nprint(double(5), triple(5))",
+    "options": [
+      "A: Only B is true",
+      "B: Nothing is printed",
+      "C: Logical error but no exception",
+      "D: An exception is raised"
+    ],
+    "answer": "A",
+    "topic": "Closures",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 160,
+    "question": "What will be the output of the following Python code?\n\nwith open(\"sample.txt\", \"w\") as f:\n    f.write(\"Line1\\nLine2\\nLine3\")\n\nwith open(\"sample.txt\", \"r\") as f:\n    lines = f.readlines()\n\nprint(lines[0].strip())",
+    "options": [
+      "A: Nothing is printed",
+      "B: Logical error but no exception",
+      "C: Code runs and prints correct output",
+      "D: Only B is true"
+    ],
+    "answer": "C",
+    "topic": "File Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 161,
+    "question": "What will be the output of the following Python code?\n\nwith open(\"sample.txt\", \"w\") as f:\n    f.write(\"Line1\\nLine2\\nLine3\")\n\nwith open(\"sample.txt\", \"r\") as f:\n    lines = f.readlines()\n\nprint(lines[0].strip())",
+    "options": [
+      "A: An exception is raised",
+      "B: Code runs and prints correct output",
+      "C: Logical error but no exception",
+      "D: Output depends on Python version"
+    ],
+    "answer": "B",
+    "topic": "File Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 162,
+    "question": "What will be the output of the following Python code?\n\ndef multiplier(factor):\n    def multiply(x):\n        return x * factor\n    return multiply\n\ndouble = multiplier(2)\ntriple = multiplier(3)\nprint(double(5), triple(5))",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: Nothing is printed",
+      "C: Logical error but no exception",
+      "D: Output depends on Python version"
+    ],
+    "answer": "D",
+    "topic": "Closures",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 163,
+    "question": "What will be the output of the following Python code?\n\ndef uppercase(func):\n    def wrapper():\n        return func().upper()\n    return wrapper\n\n@uppercase\ndef greet():\n    return \"hello\"\n\nprint(greet())",
+    "options": [
+      "A: Nothing is printed",
+      "B: Only B is true",
+      "C: Code runs and prints correct output",
+      "D: Logical error but no exception"
+    ],
+    "answer": "A",
+    "topic": "Decorators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 164,
+    "question": "What will be the output of the following Python code?\n\nwith open(\"sample.txt\", \"w\") as f:\n    f.write(\"Line1\\nLine2\\nLine3\")\n\nwith open(\"sample.txt\", \"r\") as f:\n    lines = f.readlines()\n\nprint(lines[0].strip())",
+    "options": [
+      "A: Logical error but no exception",
+      "B: Only B is true",
+      "C: Code runs and prints correct output",
+      "D: An exception is raised"
+    ],
+    "answer": "B",
+    "topic": "File Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 165,
+    "question": "What will be the output of the following Python code?\n\ndef uppercase(func):\n    def wrapper():\n        return func().upper()\n    return wrapper\n\n@uppercase\ndef greet():\n    return \"hello\"\n\nprint(greet())",
+    "options": [
+      "A: Logical error but no exception",
+      "B: Output depends on Python version",
+      "C: Nothing is printed",
+      "D: An exception is raised"
+    ],
+    "answer": "D",
+    "topic": "Decorators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 166,
+    "question": "What will be the output of the following Python code?\n\nclass A:\n    def __init__(self):\n        self.x = 10\n\n    def display(self):\n        print(self.x)\n\na = A()\na.display()",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: Nothing is printed",
+      "C: None of the above",
+      "D: An exception is raised"
+    ],
+    "answer": "B",
+    "topic": "OOP",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 167,
+    "question": "What will be the output of the following Python code?\n\ntry:\n    a = 10\n    b = 0\n    result = a / b\nexcept ZeroDivisionError:\n    print(\"Division by zero\")\nelse:\n    print(result)\nfinally:\n    print(\"Cleanup done\")",
+    "options": [
+      "A: None of the above",
+      "B: Logical error but no exception",
+      "C: An exception is raised",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "B",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 168,
+    "question": "What will be the output of the following Python code?\n\ntry:\n    a = 10\n    b = 0\n    result = a / b\nexcept ZeroDivisionError:\n    print(\"Division by zero\")\nelse:\n    print(result)\nfinally:\n    print(\"Cleanup done\")",
+    "options": [
+      "A: Logical error but no exception",
+      "B: An exception is raised",
+      "C: None of the above",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "B",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 169,
+    "question": "What will be the output of the following Python code?\n\nfrom dataclasses import dataclass\n\n@dataclass\nclass Book:\n    title: str\n    pages: int\n\nb = Book(\"Python\", 300)\nprint(b.title)\nprint(b.pages)",
+    "options": [
+      "A: Logical error but no exception",
+      "B: None of the above",
+      "C: An exception is raised",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "B",
+    "topic": "Dataclasses",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 170,
+    "question": "What will be the output of the following Python code?\n\nfrom dataclasses import dataclass\n\n@dataclass\nclass Book:\n    title: str\n    pages: int\n\nb = Book(\"Python\", 300)\nprint(b.title)\nprint(b.pages)",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: Output depends on Python version",
+      "C: An exception is raised",
+      "D: Logical error but no exception"
+    ],
+    "answer": "D",
+    "topic": "Dataclasses",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 171,
+    "question": "What will be the output of the following Python code?\n\ndef multiplier(factor):\n    def multiply(x):\n        return x * factor\n    return multiply\n\ndouble = multiplier(2)\ntriple = multiplier(3)\nprint(double(5), triple(5))",
+    "options": [
+      "A: Nothing is printed",
+      "B: None of the above",
+      "C: An exception is raised",
+      "D: Logical error but no exception"
+    ],
+    "answer": "D",
+    "topic": "Closures",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 172,
+    "question": "What will be the output of the following Python code?\n\nfrom dataclasses import dataclass\n\n@dataclass\nclass Book:\n    title: str\n    pages: int\n\nb = Book(\"Python\", 300)\nprint(b.title)\nprint(b.pages)",
+    "options": [
+      "A: An exception is raised",
+      "B: Code runs and prints correct output",
+      "C: Both A and B",
+      "D: Logical error but no exception"
+    ],
+    "answer": "C",
+    "topic": "Dataclasses",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 173,
+    "question": "What will be the output of the following Python code?\n\ndef countdown(n):\n    while n > 0:\n        yield n\n        n -= 1\n\ngen = countdown(3)\nprint(next(gen))\nprint(next(gen))",
+    "options": [
+      "A: An exception is raised",
+      "B: Nothing is printed",
+      "C: None of the above",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "A",
+    "topic": "Generators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 174,
+    "question": "What will be the output of the following Python code?\n\nwith open(\"sample.txt\", \"w\") as f:\n    f.write(\"Line1\\nLine2\\nLine3\")\n\nwith open(\"sample.txt\", \"r\") as f:\n    lines = f.readlines()\n\nprint(lines[0].strip())",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: Logical error but no exception",
+      "C: Only B is true",
+      "D: Nothing is printed"
+    ],
+    "answer": "A",
+    "topic": "File Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 175,
+    "question": "What will be the output of the following Python code?\n\nclass Test:\n    def __enter__(self):\n        print(\"Enter\")\n        return \"Inside\"\n    def __exit__(self, *args):\n        print(\"Exit\")\n\nwith Test() as val:\n    print(val)",
+    "options": [
+      "A: Logical error but no exception",
+      "B: Code runs and prints correct output",
+      "C: None of the above",
+      "D: An exception is raised"
+    ],
+    "answer": "B",
+    "topic": "Context Managers",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 176,
+    "question": "What will be the output of the following Python code?\n\ndef multiplier(factor):\n    def multiply(x):\n        return x * factor\n    return multiply\n\ndouble = multiplier(2)\ntriple = multiplier(3)\nprint(double(5), triple(5))",
+    "options": [
+      "A: Logical error but no exception",
+      "B: An exception is raised",
+      "C: Code runs and prints correct output",
+      "D: Only B is true"
+    ],
+    "answer": "B",
+    "topic": "Closures",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 177,
+    "question": "What will be the output of the following Python code?\n\ndef factorial(n):\n    if n <= 1:\n        return 1\n    return n * factorial(n - 1)\n\nprint(factorial(3))\nprint(factorial(4))\nprint(factorial(5))",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: Nothing is printed",
+      "C: Both A and B",
+      "D: Logical error but no exception"
+    ],
+    "answer": "B",
+    "topic": "Recursion",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 178,
+    "question": "What will be the output of the following Python code?\n\ndef countdown(n):\n    while n > 0:\n        yield n\n        n -= 1\n\ngen = countdown(3)\nprint(next(gen))\nprint(next(gen))",
+    "options": [
+      "A: Nothing is printed",
+      "B: Logical error but no exception",
+      "C: None of the above",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "A",
+    "topic": "Generators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 179,
+    "question": "What will be the output of the following Python code?\n\ntry:\n    a = 10\n    b = 0\n    result = a / b\nexcept ZeroDivisionError:\n    print(\"Division by zero\")\nelse:\n    print(result)\nfinally:\n    print(\"Cleanup done\")",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: Both A and B",
+      "C: Nothing is printed",
+      "D: Logical error but no exception"
+    ],
+    "answer": "B",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 180,
+    "question": "What will be the output of the following Python code?\n\nimport re\ntext = \"Call me at 9123456789 or 8123456780\"\npattern = r\"\\b\\d{10}\\b\"\nmatches = re.findall(pattern, text)\n\nfor num in matches:\n    print(num)",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: An exception is raised",
+      "C: Both A and B",
+      "D: Logical error but no exception"
+    ],
+    "answer": "A",
+    "topic": "Regex",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 181,
+    "question": "What will be the output of the following Python code?\n\nclass Test:\n    def __enter__(self):\n        print(\"Enter\")\n        return \"Inside\"\n    def __exit__(self, *args):\n        print(\"Exit\")\n\nwith Test() as val:\n    print(val)",
+    "options": [
+      "A: Logical error but no exception",
+      "B: An exception is raised",
+      "C: Nothing is printed",
+      "D: Only B is true"
+    ],
+    "answer": "A",
+    "topic": "Context Managers",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 182,
+    "question": "What will be the output of the following Python code?\n\nwith open(\"sample.txt\", \"w\") as f:\n    f.write(\"Line1\\nLine2\\nLine3\")\n\nwith open(\"sample.txt\", \"r\") as f:\n    lines = f.readlines()\n\nprint(lines[0].strip())",
+    "options": [
+      "A: None of the above",
+      "B: Nothing is printed",
+      "C: Logical error but no exception",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "A",
+    "topic": "File Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 183,
+    "question": "What will be the output of the following Python code?\n\ndef uppercase(func):\n    def wrapper():\n        return func().upper()\n    return wrapper\n\n@uppercase\ndef greet():\n    return \"hello\"\n\nprint(greet())",
+    "options": [
+      "A: Only B is true",
+      "B: An exception is raised",
+      "C: Nothing is printed",
+      "D: Logical error but no exception"
+    ],
+    "answer": "D",
+    "topic": "Decorators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 184,
+    "question": "What will be the output of the following Python code?\n\nimport re\ntext = \"Call me at 9123456789 or 8123456780\"\npattern = r\"\\b\\d{10}\\b\"\nmatches = re.findall(pattern, text)\n\nfor num in matches:\n    print(num)",
+    "options": [
+      "A: Nothing is printed",
+      "B: Logical error but no exception",
+      "C: Output depends on Python version",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "C",
+    "topic": "Regex",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 185,
+    "question": "What will be the output of the following Python code?\n\ndef uppercase(func):\n    def wrapper():\n        return func().upper()\n    return wrapper\n\n@uppercase\ndef greet():\n    return \"hello\"\n\nprint(greet())",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: None of the above",
+      "C: Nothing is printed",
+      "D: An exception is raised"
+    ],
+    "answer": "B",
+    "topic": "Decorators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 186,
+    "question": "What will be the output of the following Python code?\n\ndef uppercase(func):\n    def wrapper():\n        return func().upper()\n    return wrapper\n\n@uppercase\ndef greet():\n    return \"hello\"\n\nprint(greet())",
+    "options": [
+      "A: An exception is raised",
+      "B: Code runs and prints correct output",
+      "C: Nothing is printed",
+      "D: Output depends on Python version"
+    ],
+    "answer": "C",
+    "topic": "Decorators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 187,
+    "question": "What will be the output of the following Python code?\n\nclass A:\n    def __init__(self):\n        self.x = 10\n\n    def display(self):\n        print(self.x)\n\na = A()\na.display()",
+    "options": [
+      "A: An exception is raised",
+      "B: Nothing is printed",
+      "C: Only B is true",
+      "D: Logical error but no exception"
+    ],
+    "answer": "C",
+    "topic": "OOP",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 188,
+    "question": "What will be the output of the following Python code?\n\ndef factorial(n):\n    if n <= 1:\n        return 1\n    return n * factorial(n - 1)\n\nprint(factorial(3))\nprint(factorial(4))\nprint(factorial(5))",
+    "options": [
+      "A: Logical error but no exception",
+      "B: Only B is true",
+      "C: Nothing is printed",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "C",
+    "topic": "Recursion",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 189,
+    "question": "What will be the output of the following Python code?\n\ntry:\n    a = 10\n    b = 0\n    result = a / b\nexcept ZeroDivisionError:\n    print(\"Division by zero\")\nelse:\n    print(result)\nfinally:\n    print(\"Cleanup done\")",
+    "options": [
+      "A: An exception is raised",
+      "B: Output depends on Python version",
+      "C: Code runs and prints correct output",
+      "D: Nothing is printed"
+    ],
+    "answer": "D",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 190,
+    "question": "What will be the output of the following Python code?\n\ndef factorial(n):\n    if n <= 1:\n        return 1\n    return n * factorial(n - 1)\n\nprint(factorial(3))\nprint(factorial(4))\nprint(factorial(5))",
+    "options": [
+      "A: An exception is raised",
+      "B: Code runs and prints correct output",
+      "C: Nothing is printed",
+      "D: Only B is true"
+    ],
+    "answer": "C",
+    "topic": "Recursion",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 191,
+    "question": "What will be the output of the following Python code?\n\ndef countdown(n):\n    while n > 0:\n        yield n\n        n -= 1\n\ngen = countdown(3)\nprint(next(gen))\nprint(next(gen))",
+    "options": [
+      "A: Logical error but no exception",
+      "B: Nothing is printed",
+      "C: None of the above",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "A",
+    "topic": "Generators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 192,
+    "question": "What will be the output of the following Python code?\n\nclass A:\n    def __init__(self):\n        self.x = 10\n\n    def display(self):\n        print(self.x)\n\na = A()\na.display()",
+    "options": [
+      "A: Nothing is printed",
+      "B: Logical error but no exception",
+      "C: None of the above",
+      "D: An exception is raised"
+    ],
+    "answer": "C",
+    "topic": "OOP",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 193,
+    "question": "What will be the output of the following Python code?\n\ndef factorial(n):\n    if n <= 1:\n        return 1\n    return n * factorial(n - 1)\n\nprint(factorial(3))\nprint(factorial(4))\nprint(factorial(5))",
+    "options": [
+      "A: Logical error but no exception",
+      "B: Code runs and prints correct output",
+      "C: Output depends on Python version",
+      "D: Nothing is printed"
+    ],
+    "answer": "A",
+    "topic": "Recursion",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 194,
+    "question": "What will be the output of the following Python code?\n\nwith open(\"sample.txt\", \"w\") as f:\n    f.write(\"Line1\\nLine2\\nLine3\")\n\nwith open(\"sample.txt\", \"r\") as f:\n    lines = f.readlines()\n\nprint(lines[0].strip())",
+    "options": [
+      "A: Logical error but no exception",
+      "B: Code runs and prints correct output",
+      "C: Nothing is printed",
+      "D: Only B is true"
+    ],
+    "answer": "C",
+    "topic": "File Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 195,
+    "question": "What will be the output of the following Python code?\n\ntry:\n    a = 10\n    b = 0\n    result = a / b\nexcept ZeroDivisionError:\n    print(\"Division by zero\")\nelse:\n    print(result)\nfinally:\n    print(\"Cleanup done\")",
+    "options": [
+      "A: Nothing is printed",
+      "B: Only B is true",
+      "C: Logical error but no exception",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "D",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 196,
+    "question": "What will be the output of the following Python code?\n\ndef multiplier(factor):\n    def multiply(x):\n        return x * factor\n    return multiply\n\ndouble = multiplier(2)\ntriple = multiplier(3)\nprint(double(5), triple(5))",
+    "options": [
+      "A: Logical error but no exception",
+      "B: Nothing is printed",
+      "C: Code runs and prints correct output",
+      "D: None of the above"
+    ],
+    "answer": "D",
+    "topic": "Closures",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 197,
+    "question": "What will be the output of the following Python code?\n\ndef factorial(n):\n    if n <= 1:\n        return 1\n    return n * factorial(n - 1)\n\nprint(factorial(3))\nprint(factorial(4))\nprint(factorial(5))",
+    "options": [
+      "A: An exception is raised",
+      "B: Code runs and prints correct output",
+      "C: Nothing is printed",
+      "D: None of the above"
+    ],
+    "answer": "C",
+    "topic": "Recursion",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 198,
+    "question": "What will be the output of the following Python code?\n\ndef multiplier(factor):\n    def multiply(x):\n        return x * factor\n    return multiply\n\ndouble = multiplier(2)\ntriple = multiplier(3)\nprint(double(5), triple(5))",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: An exception is raised",
+      "C: Both A and B",
+      "D: Nothing is printed"
+    ],
+    "answer": "A",
+    "topic": "Closures",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 199,
+    "question": "What will be the output of the following Python code?\n\nclass Test:\n    def __enter__(self):\n        print(\"Enter\")\n        return \"Inside\"\n    def __exit__(self, *args):\n        print(\"Exit\")\n\nwith Test() as val:\n    print(val)",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: An exception is raised",
+      "C: Nothing is printed",
+      "D: Only B is true"
+    ],
+    "answer": "A",
+    "topic": "Context Managers",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 200,
+    "question": "What will be the output of the following Python code?\n\nfrom dataclasses import dataclass\n\n@dataclass\nclass Book:\n    title: str\n    pages: int\n\nb = Book(\"Python\", 300)\nprint(b.title)\nprint(b.pages)",
+    "options": [
+      "A: Logical error but no exception",
+      "B: An exception is raised",
+      "C: Code runs and prints correct output",
+      "D: None of the above"
+    ],
+    "answer": "D",
+    "topic": "Dataclasses",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 201,
+    "question": "What will be the output of the following Python code?\n\ndef multiplier(factor):\n    def multiply(x):\n        return x * factor\n    return multiply\n\ndouble = multiplier(2)\ntriple = multiplier(3)\nprint(double(5), triple(5))",
+    "options": [
+      "A: An exception is raised",
+      "B: Nothing is printed",
+      "C: Logical error but no exception",
+      "D: None of the above"
+    ],
+    "answer": "C",
+    "topic": "Closures",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 202,
+    "question": "What will be the output of the following Python code?\n\ntry:\n    a = 10\n    b = 0\n    result = a / b\nexcept ZeroDivisionError:\n    print(\"Division by zero\")\nelse:\n    print(result)\nfinally:\n    print(\"Cleanup done\")",
+    "options": [
+      "A: Nothing is printed",
+      "B: Code runs and prints correct output",
+      "C: None of the above",
+      "D: An exception is raised"
+    ],
+    "answer": "D",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 203,
+    "question": "What will be the output of the following Python code?\n\nfrom dataclasses import dataclass\n\n@dataclass\nclass Book:\n    title: str\n    pages: int\n\nb = Book(\"Python\", 300)\nprint(b.title)\nprint(b.pages)",
+    "options": [
+      "A: An exception is raised",
+      "B: Output depends on Python version",
+      "C: Code runs and prints correct output",
+      "D: Logical error but no exception"
+    ],
+    "answer": "A",
+    "topic": "Dataclasses",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 204,
+    "question": "What will be the output of the following Python code?\n\nclass Test:\n    def __enter__(self):\n        print(\"Enter\")\n        return \"Inside\"\n    def __exit__(self, *args):\n        print(\"Exit\")\n\nwith Test() as val:\n    print(val)",
+    "options": [
+      "A: Nothing is printed",
+      "B: An exception is raised",
+      "C: None of the above",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "A",
+    "topic": "Context Managers",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 205,
+    "question": "What will be the output of the following Python code?\n\ndef multiplier(factor):\n    def multiply(x):\n        return x * factor\n    return multiply\n\ndouble = multiplier(2)\ntriple = multiplier(3)\nprint(double(5), triple(5))",
+    "options": [
+      "A: Nothing is printed",
+      "B: Only B is true",
+      "C: Code runs and prints correct output",
+      "D: An exception is raised"
+    ],
+    "answer": "B",
+    "topic": "Closures",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 206,
+    "question": "What will be the output of the following Python code?\n\nclass Test:\n    def __enter__(self):\n        print(\"Enter\")\n        return \"Inside\"\n    def __exit__(self, *args):\n        print(\"Exit\")\n\nwith Test() as val:\n    print(val)",
+    "options": [
+      "A: Logical error but no exception",
+      "B: Output depends on Python version",
+      "C: Code runs and prints correct output",
+      "D: Nothing is printed"
+    ],
+    "answer": "C",
+    "topic": "Context Managers",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 207,
+    "question": "What will be the output of the following Python code?\n\nwith open(\"sample.txt\", \"w\") as f:\n    f.write(\"Line1\\nLine2\\nLine3\")\n\nwith open(\"sample.txt\", \"r\") as f:\n    lines = f.readlines()\n\nprint(lines[0].strip())",
+    "options": [
+      "A: Nothing is printed",
+      "B: None of the above",
+      "C: Logical error but no exception",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "C",
+    "topic": "File Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 208,
+    "question": "What will be the output of the following Python code?\n\ndef factorial(n):\n    if n <= 1:\n        return 1\n    return n * factorial(n - 1)\n\nprint(factorial(3))\nprint(factorial(4))\nprint(factorial(5))",
+    "options": [
+      "A: Both A and B",
+      "B: Code runs and prints correct output",
+      "C: Nothing is printed",
+      "D: An exception is raised"
+    ],
+    "answer": "D",
+    "topic": "Recursion",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 209,
+    "question": "What will be the output of the following Python code?\n\nclass Test:\n    def __enter__(self):\n        print(\"Enter\")\n        return \"Inside\"\n    def __exit__(self, *args):\n        print(\"Exit\")\n\nwith Test() as val:\n    print(val)",
+    "options": [
+      "A: An exception is raised",
+      "B: Nothing is printed",
+      "C: Logical error but no exception",
+      "D: Only B is true"
+    ],
+    "answer": "B",
+    "topic": "Context Managers",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 210,
+    "question": "What will be the output of the following Python code?\n\ndef factorial(n):\n    if n <= 1:\n        return 1\n    return n * factorial(n - 1)\n\nprint(factorial(3))\nprint(factorial(4))\nprint(factorial(5))",
+    "options": [
+      "A: Logical error but no exception",
+      "B: Code runs and prints correct output",
+      "C: Nothing is printed",
+      "D: Both A and B"
+    ],
+    "answer": "C",
+    "topic": "Recursion",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 211,
+    "question": "What will be the output of the following Python code?\n\ntry:\n    a = 10\n    b = 0\n    result = a / b\nexcept ZeroDivisionError:\n    print(\"Division by zero\")\nelse:\n    print(result)\nfinally:\n    print(\"Cleanup done\")",
+    "options": [
+      "A: Nothing is printed",
+      "B: Output depends on Python version",
+      "C: An exception is raised",
+      "D: Logical error but no exception"
+    ],
+    "answer": "C",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 212,
+    "question": "What will be the output of the following Python code?\n\nimport re\ntext = \"Call me at 9123456789 or 8123456780\"\npattern = r\"\\b\\d{10}\\b\"\nmatches = re.findall(pattern, text)\n\nfor num in matches:\n    print(num)",
+    "options": [
+      "A: An exception is raised",
+      "B: Logical error but no exception",
+      "C: Code runs and prints correct output",
+      "D: None of the above"
+    ],
+    "answer": "C",
+    "topic": "Regex",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 213,
+    "question": "What will be the output of the following Python code?\n\ndef uppercase(func):\n    def wrapper():\n        return func().upper()\n    return wrapper\n\n@uppercase\ndef greet():\n    return \"hello\"\n\nprint(greet())",
+    "options": [
+      "A: Logical error but no exception",
+      "B: An exception is raised",
+      "C: Nothing is printed",
+      "D: None of the above"
+    ],
+    "answer": "C",
+    "topic": "Decorators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 214,
+    "question": "What will be the output of the following Python code?\n\nimport re\ntext = \"Call me at 9123456789 or 8123456780\"\npattern = r\"\\b\\d{10}\\b\"\nmatches = re.findall(pattern, text)\n\nfor num in matches:\n    print(num)",
+    "options": [
+      "A: Logical error but no exception",
+      "B: Both A and B",
+      "C: Code runs and prints correct output",
+      "D: Nothing is printed"
+    ],
+    "answer": "A",
+    "topic": "Regex",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 215,
+    "question": "What will be the output of the following Python code?\n\ndef factorial(n):\n    if n <= 1:\n        return 1\n    return n * factorial(n - 1)\n\nprint(factorial(3))\nprint(factorial(4))\nprint(factorial(5))",
+    "options": [
+      "A: Logical error but no exception",
+      "B: An exception is raised",
+      "C: Code runs and prints correct output",
+      "D: Only B is true"
+    ],
+    "answer": "C",
+    "topic": "Recursion",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 216,
+    "question": "What will be the output of the following Python code?\n\nclass Test:\n    def __enter__(self):\n        print(\"Enter\")\n        return \"Inside\"\n    def __exit__(self, *args):\n        print(\"Exit\")\n\nwith Test() as val:\n    print(val)",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: Logical error but no exception",
+      "C: Output depends on Python version",
+      "D: Nothing is printed"
+    ],
+    "answer": "A",
+    "topic": "Context Managers",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 217,
+    "question": "What will be the output of the following Python code?\n\ndef countdown(n):\n    while n > 0:\n        yield n\n        n -= 1\n\ngen = countdown(3)\nprint(next(gen))\nprint(next(gen))",
+    "options": [
+      "A: Logical error but no exception",
+      "B: None of the above",
+      "C: Nothing is printed",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "D",
+    "topic": "Generators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 218,
+    "question": "What will be the output of the following Python code?\n\ndef countdown(n):\n    while n > 0:\n        yield n\n        n -= 1\n\ngen = countdown(3)\nprint(next(gen))\nprint(next(gen))",
+    "options": [
+      "A: An exception is raised",
+      "B: None of the above",
+      "C: Logical error but no exception",
+      "D: Nothing is printed"
+    ],
+    "answer": "B",
+    "topic": "Generators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 219,
+    "question": "What will be the output of the following Python code?\n\ndef factorial(n):\n    if n <= 1:\n        return 1\n    return n * factorial(n - 1)\n\nprint(factorial(3))\nprint(factorial(4))\nprint(factorial(5))",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: Nothing is printed",
+      "C: Output depends on Python version",
+      "D: An exception is raised"
+    ],
+    "answer": "B",
+    "topic": "Recursion",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 220,
+    "question": "What will be the output of the following Python code?\n\ndef countdown(n):\n    while n > 0:\n        yield n\n        n -= 1\n\ngen = countdown(3)\nprint(next(gen))\nprint(next(gen))",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: Only B is true",
+      "C: An exception is raised",
+      "D: Nothing is printed"
+    ],
+    "answer": "D",
+    "topic": "Generators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 221,
+    "question": "What will be the output of the following Python code?\n\ndef factorial(n):\n    if n <= 1:\n        return 1\n    return n * factorial(n - 1)\n\nprint(factorial(3))\nprint(factorial(4))\nprint(factorial(5))",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: Both A and B",
+      "C: Nothing is printed",
+      "D: Logical error but no exception"
+    ],
+    "answer": "A",
+    "topic": "Recursion",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 222,
+    "question": "What will be the output of the following Python code?\n\nclass Test:\n    def __enter__(self):\n        print(\"Enter\")\n        return \"Inside\"\n    def __exit__(self, *args):\n        print(\"Exit\")\n\nwith Test() as val:\n    print(val)",
+    "options": [
+      "A: Output depends on Python version",
+      "B: An exception is raised",
+      "C: Code runs and prints correct output",
+      "D: Logical error but no exception"
+    ],
+    "answer": "A",
+    "topic": "Context Managers",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 223,
+    "question": "What will be the output of the following Python code?\n\ndef uppercase(func):\n    def wrapper():\n        return func().upper()\n    return wrapper\n\n@uppercase\ndef greet():\n    return \"hello\"\n\nprint(greet())",
+    "options": [
+      "A: Logical error but no exception",
+      "B: Code runs and prints correct output",
+      "C: Nothing is printed",
+      "D: Output depends on Python version"
+    ],
+    "answer": "A",
+    "topic": "Decorators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 224,
+    "question": "What will be the output of the following Python code?\n\ntry:\n    a = 10\n    b = 0\n    result = a / b\nexcept ZeroDivisionError:\n    print(\"Division by zero\")\nelse:\n    print(result)\nfinally:\n    print(\"Cleanup done\")",
+    "options": [
+      "A: Nothing is printed",
+      "B: None of the above",
+      "C: Logical error but no exception",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "C",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 225,
+    "question": "What will be the output of the following Python code?\n\nimport re\ntext = \"Call me at 9123456789 or 8123456780\"\npattern = r\"\\b\\d{10}\\b\"\nmatches = re.findall(pattern, text)\n\nfor num in matches:\n    print(num)",
+    "options": [
+      "A: An exception is raised",
+      "B: Output depends on Python version",
+      "C: Logical error but no exception",
+      "D: Nothing is printed"
+    ],
+    "answer": "B",
+    "topic": "Regex",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 226,
+    "question": "What will be the output of the following Python code?\n\nclass A:\n    def __init__(self):\n        self.x = 10\n\n    def display(self):\n        print(self.x)\n\na = A()\na.display()",
+    "options": [
+      "A: Both A and B",
+      "B: Code runs and prints correct output",
+      "C: An exception is raised",
+      "D: Logical error but no exception"
+    ],
+    "answer": "A",
+    "topic": "OOP",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 227,
+    "question": "What will be the output of the following Python code?\n\ntry:\n    a = 10\n    b = 0\n    result = a / b\nexcept ZeroDivisionError:\n    print(\"Division by zero\")\nelse:\n    print(result)\nfinally:\n    print(\"Cleanup done\")",
+    "options": [
+      "A: Logical error but no exception",
+      "B: Code runs and prints correct output",
+      "C: Only B is true",
+      "D: An exception is raised"
+    ],
+    "answer": "D",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 228,
+    "question": "What will be the output of the following Python code?\n\ntry:\n    a = 10\n    b = 0\n    result = a / b\nexcept ZeroDivisionError:\n    print(\"Division by zero\")\nelse:\n    print(result)\nfinally:\n    print(\"Cleanup done\")",
+    "options": [
+      "A: Logical error but no exception",
+      "B: Both A and B",
+      "C: Code runs and prints correct output",
+      "D: An exception is raised"
+    ],
+    "answer": "B",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 229,
+    "question": "What will be the output of the following Python code?\n\ndef factorial(n):\n    if n <= 1:\n        return 1\n    return n * factorial(n - 1)\n\nprint(factorial(3))\nprint(factorial(4))\nprint(factorial(5))",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: Output depends on Python version",
+      "C: Nothing is printed",
+      "D: An exception is raised"
+    ],
+    "answer": "C",
+    "topic": "Recursion",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 230,
+    "question": "What will be the output of the following Python code?\n\nwith open(\"sample.txt\", \"w\") as f:\n    f.write(\"Line1\\nLine2\\nLine3\")\n\nwith open(\"sample.txt\", \"r\") as f:\n    lines = f.readlines()\n\nprint(lines[0].strip())",
+    "options": [
+      "A: An exception is raised",
+      "B: Only B is true",
+      "C: Logical error but no exception",
+      "D: Nothing is printed"
+    ],
+    "answer": "A",
+    "topic": "File Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 231,
+    "question": "What will be the output of the following Python code?\n\ndef factorial(n):\n    if n <= 1:\n        return 1\n    return n * factorial(n - 1)\n\nprint(factorial(3))\nprint(factorial(4))\nprint(factorial(5))",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: Nothing is printed",
+      "C: Both A and B",
+      "D: An exception is raised"
+    ],
+    "answer": "B",
+    "topic": "Recursion",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 232,
+    "question": "What will be the output of the following Python code?\n\nclass Test:\n    def __enter__(self):\n        print(\"Enter\")\n        return \"Inside\"\n    def __exit__(self, *args):\n        print(\"Exit\")\n\nwith Test() as val:\n    print(val)",
+    "options": [
+      "A: An exception is raised",
+      "B: Logical error but no exception",
+      "C: Both A and B",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "C",
+    "topic": "Context Managers",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 233,
+    "question": "What will be the output of the following Python code?\n\nwith open(\"sample.txt\", \"w\") as f:\n    f.write(\"Line1\\nLine2\\nLine3\")\n\nwith open(\"sample.txt\", \"r\") as f:\n    lines = f.readlines()\n\nprint(lines[0].strip())",
+    "options": [
+      "A: Logical error but no exception",
+      "B: Nothing is printed",
+      "C: Code runs and prints correct output",
+      "D: Only B is true"
+    ],
+    "answer": "D",
+    "topic": "File Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 234,
+    "question": "What will be the output of the following Python code?\n\ndef multiplier(factor):\n    def multiply(x):\n        return x * factor\n    return multiply\n\ndouble = multiplier(2)\ntriple = multiplier(3)\nprint(double(5), triple(5))",
+    "options": [
+      "A: Nothing is printed",
+      "B: None of the above",
+      "C: An exception is raised",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "C",
+    "topic": "Closures",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 235,
+    "question": "What will be the output of the following Python code?\n\ndef countdown(n):\n    while n > 0:\n        yield n\n        n -= 1\n\ngen = countdown(3)\nprint(next(gen))\nprint(next(gen))",
+    "options": [
+      "A: Logical error but no exception",
+      "B: Nothing is printed",
+      "C: Code runs and prints correct output",
+      "D: Both A and B"
+    ],
+    "answer": "C",
+    "topic": "Generators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 236,
+    "question": "What will be the output of the following Python code?\n\nclass Test:\n    def __enter__(self):\n        print(\"Enter\")\n        return \"Inside\"\n    def __exit__(self, *args):\n        print(\"Exit\")\n\nwith Test() as val:\n    print(val)",
+    "options": [
+      "A: Both A and B",
+      "B: Logical error but no exception",
+      "C: Code runs and prints correct output",
+      "D: Nothing is printed"
+    ],
+    "answer": "B",
+    "topic": "Context Managers",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 237,
+    "question": "What will be the output of the following Python code?\n\nclass A:\n    def __init__(self):\n        self.x = 10\n\n    def display(self):\n        print(self.x)\n\na = A()\na.display()",
+    "options": [
+      "A: Nothing is printed",
+      "B: Output depends on Python version",
+      "C: An exception is raised",
+      "D: Logical error but no exception"
+    ],
+    "answer": "B",
+    "topic": "OOP",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 238,
+    "question": "What will be the output of the following Python code?\n\ntry:\n    a = 10\n    b = 0\n    result = a / b\nexcept ZeroDivisionError:\n    print(\"Division by zero\")\nelse:\n    print(result)\nfinally:\n    print(\"Cleanup done\")",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: Logical error but no exception",
+      "C: None of the above",
+      "D: Nothing is printed"
+    ],
+    "answer": "D",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 239,
+    "question": "What will be the output of the following Python code?\n\ndef countdown(n):\n    while n > 0:\n        yield n\n        n -= 1\n\ngen = countdown(3)\nprint(next(gen))\nprint(next(gen))",
+    "options": [
+      "A: Only B is true",
+      "B: Logical error but no exception",
+      "C: Code runs and prints correct output",
+      "D: An exception is raised"
+    ],
+    "answer": "C",
+    "topic": "Generators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 240,
+    "question": "What will be the output of the following Python code?\n\nfrom dataclasses import dataclass\n\n@dataclass\nclass Book:\n    title: str\n    pages: int\n\nb = Book(\"Python\", 300)\nprint(b.title)\nprint(b.pages)",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: Nothing is printed",
+      "C: Logical error but no exception",
+      "D: Only B is true"
+    ],
+    "answer": "A",
+    "topic": "Dataclasses",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 241,
+    "question": "What will be the output of the following Python code?\n\ntry:\n    a = 10\n    b = 0\n    result = a / b\nexcept ZeroDivisionError:\n    print(\"Division by zero\")\nelse:\n    print(result)\nfinally:\n    print(\"Cleanup done\")",
+    "options": [
+      "A: An exception is raised",
+      "B: Code runs and prints correct output",
+      "C: Output depends on Python version",
+      "D: Nothing is printed"
+    ],
+    "answer": "D",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 242,
+    "question": "What will be the output of the following Python code?\n\ndef uppercase(func):\n    def wrapper():\n        return func().upper()\n    return wrapper\n\n@uppercase\ndef greet():\n    return \"hello\"\n\nprint(greet())",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: An exception is raised",
+      "C: Both A and B",
+      "D: Logical error but no exception"
+    ],
+    "answer": "D",
+    "topic": "Decorators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 243,
+    "question": "What will be the output of the following Python code?\n\ndef factorial(n):\n    if n <= 1:\n        return 1\n    return n * factorial(n - 1)\n\nprint(factorial(3))\nprint(factorial(4))\nprint(factorial(5))",
+    "options": [
+      "A: Both A and B",
+      "B: Nothing is printed",
+      "C: An exception is raised",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "D",
+    "topic": "Recursion",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 244,
+    "question": "What will be the output of the following Python code?\n\ndef countdown(n):\n    while n > 0:\n        yield n\n        n -= 1\n\ngen = countdown(3)\nprint(next(gen))\nprint(next(gen))",
+    "options": [
+      "A: An exception is raised",
+      "B: Logical error but no exception",
+      "C: Code runs and prints correct output",
+      "D: Both A and B"
+    ],
+    "answer": "D",
+    "topic": "Generators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 245,
+    "question": "What will be the output of the following Python code?\n\ndef factorial(n):\n    if n <= 1:\n        return 1\n    return n * factorial(n - 1)\n\nprint(factorial(3))\nprint(factorial(4))\nprint(factorial(5))",
+    "options": [
+      "A: Logical error but no exception",
+      "B: An exception is raised",
+      "C: Output depends on Python version",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "A",
+    "topic": "Recursion",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 246,
+    "question": "What will be the output of the following Python code?\n\nwith open(\"sample.txt\", \"w\") as f:\n    f.write(\"Line1\\nLine2\\nLine3\")\n\nwith open(\"sample.txt\", \"r\") as f:\n    lines = f.readlines()\n\nprint(lines[0].strip())",
+    "options": [
+      "A: Nothing is printed",
+      "B: Output depends on Python version",
+      "C: Code runs and prints correct output",
+      "D: An exception is raised"
+    ],
+    "answer": "D",
+    "topic": "File Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 247,
+    "question": "What will be the output of the following Python code?\n\nclass A:\n    def __init__(self):\n        self.x = 10\n\n    def display(self):\n        print(self.x)\n\na = A()\na.display()",
+    "options": [
+      "A: Both A and B",
+      "B: Code runs and prints correct output",
+      "C: An exception is raised",
+      "D: Nothing is printed"
+    ],
+    "answer": "D",
+    "topic": "OOP",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 248,
+    "question": "What will be the output of the following Python code?\n\ntry:\n    a = 10\n    b = 0\n    result = a / b\nexcept ZeroDivisionError:\n    print(\"Division by zero\")\nelse:\n    print(result)\nfinally:\n    print(\"Cleanup done\")",
+    "options": [
+      "A: Logical error but no exception",
+      "B: An exception is raised",
+      "C: Only B is true",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "C",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 249,
+    "question": "What will be the output of the following Python code?\n\ndef uppercase(func):\n    def wrapper():\n        return func().upper()\n    return wrapper\n\n@uppercase\ndef greet():\n    return \"hello\"\n\nprint(greet())",
+    "options": [
+      "A: Both A and B",
+      "B: Logical error but no exception",
+      "C: Nothing is printed",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "C",
+    "topic": "Decorators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 250,
+    "question": "What will be the output of the following Python code?\n\nwith open(\"sample.txt\", \"w\") as f:\n    f.write(\"Line1\\nLine2\\nLine3\")\n\nwith open(\"sample.txt\", \"r\") as f:\n    lines = f.readlines()\n\nprint(lines[0].strip())",
+    "options": [
+      "A: Logical error but no exception",
+      "B: Nothing is printed",
+      "C: An exception is raised",
+      "D: None of the above"
+    ],
+    "answer": "D",
+    "topic": "File Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 251,
+    "question": "What will be the output of the following Python code?\n\nclass Test:\n    def __enter__(self):\n        print(\"Enter\")\n        return \"Inside\"\n    def __exit__(self, *args):\n        print(\"Exit\")\n\nwith Test() as val:\n    print(val)",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: Both A and B",
+      "C: Nothing is printed",
+      "D: Logical error but no exception"
+    ],
+    "answer": "D",
+    "topic": "Context Managers",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 252,
+    "question": "What will be the output of the following Python code?\n\nimport re\ntext = \"Call me at 9123456789 or 8123456780\"\npattern = r\"\\b\\d{10}\\b\"\nmatches = re.findall(pattern, text)\n\nfor num in matches:\n    print(num)",
+    "options": [
+      "A: An exception is raised",
+      "B: Both A and B",
+      "C: Nothing is printed",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "A",
+    "topic": "Regex",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 253,
+    "question": "What will be the output of the following Python code?\n\ndef countdown(n):\n    while n > 0:\n        yield n\n        n -= 1\n\ngen = countdown(3)\nprint(next(gen))\nprint(next(gen))",
+    "options": [
+      "A: An exception is raised",
+      "B: None of the above",
+      "C: Code runs and prints correct output",
+      "D: Logical error but no exception"
+    ],
+    "answer": "D",
+    "topic": "Generators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 254,
+    "question": "What will be the output of the following Python code?\n\nfrom dataclasses import dataclass\n\n@dataclass\nclass Book:\n    title: str\n    pages: int\n\nb = Book(\"Python\", 300)\nprint(b.title)\nprint(b.pages)",
+    "options": [
+      "A: Both A and B",
+      "B: Nothing is printed",
+      "C: Logical error but no exception",
+      "D: An exception is raised"
+    ],
+    "answer": "D",
+    "topic": "Dataclasses",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 255,
+    "question": "What will be the output of the following Python code?\n\ndef multiplier(factor):\n    def multiply(x):\n        return x * factor\n    return multiply\n\ndouble = multiplier(2)\ntriple = multiplier(3)\nprint(double(5), triple(5))",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: Nothing is printed",
+      "C: Only B is true",
+      "D: An exception is raised"
+    ],
+    "answer": "B",
+    "topic": "Closures",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 256,
+    "question": "What will be the output of the following Python code?\n\nclass Test:\n    def __enter__(self):\n        print(\"Enter\")\n        return \"Inside\"\n    def __exit__(self, *args):\n        print(\"Exit\")\n\nwith Test() as val:\n    print(val)",
+    "options": [
+      "A: Nothing is printed",
+      "B: Only B is true",
+      "C: Logical error but no exception",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "B",
+    "topic": "Context Managers",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 257,
+    "question": "What will be the output of the following Python code?\n\nimport re\ntext = \"Call me at 9123456789 or 8123456780\"\npattern = r\"\\b\\d{10}\\b\"\nmatches = re.findall(pattern, text)\n\nfor num in matches:\n    print(num)",
+    "options": [
+      "A: An exception is raised",
+      "B: Logical error but no exception",
+      "C: Output depends on Python version",
+      "D: Nothing is printed"
+    ],
+    "answer": "D",
+    "topic": "Regex",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 258,
+    "question": "What will be the output of the following Python code?\n\ndef multiplier(factor):\n    def multiply(x):\n        return x * factor\n    return multiply\n\ndouble = multiplier(2)\ntriple = multiplier(3)\nprint(double(5), triple(5))",
+    "options": [
+      "A: Only B is true",
+      "B: Code runs and prints correct output",
+      "C: Nothing is printed",
+      "D: An exception is raised"
+    ],
+    "answer": "C",
+    "topic": "Closures",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 259,
+    "question": "What will be the output of the following Python code?\n\ntry:\n    a = 10\n    b = 0\n    result = a / b\nexcept ZeroDivisionError:\n    print(\"Division by zero\")\nelse:\n    print(result)\nfinally:\n    print(\"Cleanup done\")",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: Logical error but no exception",
+      "C: None of the above",
+      "D: Nothing is printed"
+    ],
+    "answer": "A",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 260,
+    "question": "What will be the output of the following Python code?\n\nclass A:\n    def __init__(self):\n        self.x = 10\n\n    def display(self):\n        print(self.x)\n\na = A()\na.display()",
+    "options": [
+      "A: Nothing is printed",
+      "B: Both A and B",
+      "C: Code runs and prints correct output",
+      "D: Logical error but no exception"
+    ],
+    "answer": "B",
+    "topic": "OOP",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 261,
+    "question": "What will be the output of the following Python code?\n\ndef uppercase(func):\n    def wrapper():\n        return func().upper()\n    return wrapper\n\n@uppercase\ndef greet():\n    return \"hello\"\n\nprint(greet())",
+    "options": [
+      "A: Both A and B",
+      "B: An exception is raised",
+      "C: Logical error but no exception",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "A",
+    "topic": "Decorators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 262,
+    "question": "What will be the output of the following Python code?\n\nwith open(\"sample.txt\", \"w\") as f:\n    f.write(\"Line1\\nLine2\\nLine3\")\n\nwith open(\"sample.txt\", \"r\") as f:\n    lines = f.readlines()\n\nprint(lines[0].strip())",
+    "options": [
+      "A: Logical error but no exception",
+      "B: Both A and B",
+      "C: Nothing is printed",
+      "D: An exception is raised"
+    ],
+    "answer": "A",
+    "topic": "File Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.014987"
+  },
+  {
+    "id": 263,
+    "question": "What will be the output of the following Python code?\n\nclass Test:\n    def __enter__(self):\n        print(\"Enter\")\n        return \"Inside\"\n    def __exit__(self, *args):\n        print(\"Exit\")\n\nwith Test() as val:\n    print(val)",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: An exception is raised",
+      "C: Nothing is printed",
+      "D: Only B is true"
+    ],
+    "answer": "A",
+    "topic": "Context Managers",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.015987"
+  },
+  {
+    "id": 264,
+    "question": "What will be the output of the following Python code?\n\ndef uppercase(func):\n    def wrapper():\n        return func().upper()\n    return wrapper\n\n@uppercase\ndef greet():\n    return \"hello\"\n\nprint(greet())",
+    "options": [
+      "A: Nothing is printed",
+      "B: Logical error but no exception",
+      "C: Both A and B",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "A",
+    "topic": "Decorators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.015987"
+  },
+  {
+    "id": 265,
+    "question": "What will be the output of the following Python code?\n\ntry:\n    a = 10\n    b = 0\n    result = a / b\nexcept ZeroDivisionError:\n    print(\"Division by zero\")\nelse:\n    print(result)\nfinally:\n    print(\"Cleanup done\")",
+    "options": [
+      "A: Nothing is printed",
+      "B: None of the above",
+      "C: An exception is raised",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "B",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.015987"
+  },
+  {
+    "id": 266,
+    "question": "What will be the output of the following Python code?\n\nclass A:\n    def __init__(self):\n        self.x = 10\n\n    def display(self):\n        print(self.x)\n\na = A()\na.display()",
+    "options": [
+      "A: An exception is raised",
+      "B: Nothing is printed",
+      "C: Logical error but no exception",
+      "D: Only B is true"
+    ],
+    "answer": "A",
+    "topic": "OOP",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.015987"
+  },
+  {
+    "id": 267,
+    "question": "What will be the output of the following Python code?\n\ndef multiplier(factor):\n    def multiply(x):\n        return x * factor\n    return multiply\n\ndouble = multiplier(2)\ntriple = multiplier(3)\nprint(double(5), triple(5))",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: Nothing is printed",
+      "C: Only B is true",
+      "D: Logical error but no exception"
+    ],
+    "answer": "A",
+    "topic": "Closures",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.015987"
+  },
+  {
+    "id": 268,
+    "question": "What will be the output of the following Python code?\n\ndef countdown(n):\n    while n > 0:\n        yield n\n        n -= 1\n\ngen = countdown(3)\nprint(next(gen))\nprint(next(gen))",
+    "options": [
+      "A: Logical error but no exception",
+      "B: Nothing is printed",
+      "C: An exception is raised",
+      "D: None of the above"
+    ],
+    "answer": "C",
+    "topic": "Generators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.015987"
+  },
+  {
+    "id": 269,
+    "question": "What will be the output of the following Python code?\n\ntry:\n    a = 10\n    b = 0\n    result = a / b\nexcept ZeroDivisionError:\n    print(\"Division by zero\")\nelse:\n    print(result)\nfinally:\n    print(\"Cleanup done\")",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: Both A and B",
+      "C: Nothing is printed",
+      "D: Logical error but no exception"
+    ],
+    "answer": "C",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.015987"
+  },
+  {
+    "id": 270,
+    "question": "What will be the output of the following Python code?\n\nclass A:\n    def __init__(self):\n        self.x = 10\n\n    def display(self):\n        print(self.x)\n\na = A()\na.display()",
+    "options": [
+      "A: Logical error but no exception",
+      "B: An exception is raised",
+      "C: Code runs and prints correct output",
+      "D: Output depends on Python version"
+    ],
+    "answer": "A",
+    "topic": "OOP",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.015987"
+  },
+  {
+    "id": 271,
+    "question": "What will be the output of the following Python code?\n\ndef uppercase(func):\n    def wrapper():\n        return func().upper()\n    return wrapper\n\n@uppercase\ndef greet():\n    return \"hello\"\n\nprint(greet())",
+    "options": [
+      "A: Nothing is printed",
+      "B: Logical error but no exception",
+      "C: Code runs and prints correct output",
+      "D: Only B is true"
+    ],
+    "answer": "D",
+    "topic": "Decorators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.015987"
+  },
+  {
+    "id": 272,
+    "question": "What will be the output of the following Python code?\n\nimport re\ntext = \"Call me at 9123456789 or 8123456780\"\npattern = r\"\\b\\d{10}\\b\"\nmatches = re.findall(pattern, text)\n\nfor num in matches:\n    print(num)",
+    "options": [
+      "A: An exception is raised",
+      "B: Only B is true",
+      "C: Code runs and prints correct output",
+      "D: Nothing is printed"
+    ],
+    "answer": "D",
+    "topic": "Regex",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.015987"
+  },
+  {
+    "id": 273,
+    "question": "What will be the output of the following Python code?\n\ndef uppercase(func):\n    def wrapper():\n        return func().upper()\n    return wrapper\n\n@uppercase\ndef greet():\n    return \"hello\"\n\nprint(greet())",
+    "options": [
+      "A: Nothing is printed",
+      "B: Logical error but no exception",
+      "C: Only B is true",
+      "D: An exception is raised"
+    ],
+    "answer": "A",
+    "topic": "Decorators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.015987"
+  },
+  {
+    "id": 274,
+    "question": "What will be the output of the following Python code?\n\nimport re\ntext = \"Call me at 9123456789 or 8123456780\"\npattern = r\"\\b\\d{10}\\b\"\nmatches = re.findall(pattern, text)\n\nfor num in matches:\n    print(num)",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: An exception is raised",
+      "C: None of the above",
+      "D: Logical error but no exception"
+    ],
+    "answer": "C",
+    "topic": "Regex",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.015987"
+  },
+  {
+    "id": 275,
+    "question": "What will be the output of the following Python code?\n\nclass A:\n    def __init__(self):\n        self.x = 10\n\n    def display(self):\n        print(self.x)\n\na = A()\na.display()",
+    "options": [
+      "A: An exception is raised",
+      "B: Only B is true",
+      "C: Code runs and prints correct output",
+      "D: Logical error but no exception"
+    ],
+    "answer": "C",
+    "topic": "OOP",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.015987"
+  },
+  {
+    "id": 276,
+    "question": "What will be the output of the following Python code?\n\ntry:\n    a = 10\n    b = 0\n    result = a / b\nexcept ZeroDivisionError:\n    print(\"Division by zero\")\nelse:\n    print(result)\nfinally:\n    print(\"Cleanup done\")",
+    "options": [
+      "A: Output depends on Python version",
+      "B: Code runs and prints correct output",
+      "C: Nothing is printed",
+      "D: An exception is raised"
+    ],
+    "answer": "A",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.015987"
+  },
+  {
+    "id": 277,
+    "question": "What will be the output of the following Python code?\n\nclass Test:\n    def __enter__(self):\n        print(\"Enter\")\n        return \"Inside\"\n    def __exit__(self, *args):\n        print(\"Exit\")\n\nwith Test() as val:\n    print(val)",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: Nothing is printed",
+      "C: An exception is raised",
+      "D: Output depends on Python version"
+    ],
+    "answer": "B",
+    "topic": "Context Managers",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.015987"
+  },
+  {
+    "id": 278,
+    "question": "What will be the output of the following Python code?\n\ndef multiplier(factor):\n    def multiply(x):\n        return x * factor\n    return multiply\n\ndouble = multiplier(2)\ntriple = multiplier(3)\nprint(double(5), triple(5))",
+    "options": [
+      "A: Only B is true",
+      "B: Code runs and prints correct output",
+      "C: Nothing is printed",
+      "D: An exception is raised"
+    ],
+    "answer": "A",
+    "topic": "Closures",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.015987"
+  },
+  {
+    "id": 279,
+    "question": "What will be the output of the following Python code?\n\ndef factorial(n):\n    if n <= 1:\n        return 1\n    return n * factorial(n - 1)\n\nprint(factorial(3))\nprint(factorial(4))\nprint(factorial(5))",
+    "options": [
+      "A: An exception is raised",
+      "B: Logical error but no exception",
+      "C: Code runs and prints correct output",
+      "D: Only B is true"
+    ],
+    "answer": "A",
+    "topic": "Recursion",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.015987"
+  },
+  {
+    "id": 280,
+    "question": "What will be the output of the following Python code?\n\nimport re\ntext = \"Call me at 9123456789 or 8123456780\"\npattern = r\"\\b\\d{10}\\b\"\nmatches = re.findall(pattern, text)\n\nfor num in matches:\n    print(num)",
+    "options": [
+      "A: Nothing is printed",
+      "B: An exception is raised",
+      "C: Output depends on Python version",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "B",
+    "topic": "Regex",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.015987"
+  },
+  {
+    "id": 281,
+    "question": "What will be the output of the following Python code?\n\nwith open(\"sample.txt\", \"w\") as f:\n    f.write(\"Line1\\nLine2\\nLine3\")\n\nwith open(\"sample.txt\", \"r\") as f:\n    lines = f.readlines()\n\nprint(lines[0].strip())",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: Nothing is printed",
+      "C: An exception is raised",
+      "D: Output depends on Python version"
+    ],
+    "answer": "A",
+    "topic": "File Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.015987"
+  },
+  {
+    "id": 282,
+    "question": "What will be the output of the following Python code?\n\nimport re\ntext = \"Call me at 9123456789 or 8123456780\"\npattern = r\"\\b\\d{10}\\b\"\nmatches = re.findall(pattern, text)\n\nfor num in matches:\n    print(num)",
+    "options": [
+      "A: Logical error but no exception",
+      "B: Nothing is printed",
+      "C: Only B is true",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "B",
+    "topic": "Regex",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.015987"
+  },
+  {
+    "id": 283,
+    "question": "What will be the output of the following Python code?\n\ndef multiplier(factor):\n    def multiply(x):\n        return x * factor\n    return multiply\n\ndouble = multiplier(2)\ntriple = multiplier(3)\nprint(double(5), triple(5))",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: Nothing is printed",
+      "C: Both A and B",
+      "D: An exception is raised"
+    ],
+    "answer": "C",
+    "topic": "Closures",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.015987"
+  },
+  {
+    "id": 284,
+    "question": "What will be the output of the following Python code?\n\ntry:\n    a = 10\n    b = 0\n    result = a / b\nexcept ZeroDivisionError:\n    print(\"Division by zero\")\nelse:\n    print(result)\nfinally:\n    print(\"Cleanup done\")",
+    "options": [
+      "A: None of the above",
+      "B: Code runs and prints correct output",
+      "C: Nothing is printed",
+      "D: Logical error but no exception"
+    ],
+    "answer": "A",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.015987"
+  },
+  {
+    "id": 285,
+    "question": "What will be the output of the following Python code?\n\ndef uppercase(func):\n    def wrapper():\n        return func().upper()\n    return wrapper\n\n@uppercase\ndef greet():\n    return \"hello\"\n\nprint(greet())",
+    "options": [
+      "A: An exception is raised",
+      "B: None of the above",
+      "C: Logical error but no exception",
+      "D: Nothing is printed"
+    ],
+    "answer": "C",
+    "topic": "Decorators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.015987"
+  },
+  {
+    "id": 286,
+    "question": "What will be the output of the following Python code?\n\ntry:\n    a = 10\n    b = 0\n    result = a / b\nexcept ZeroDivisionError:\n    print(\"Division by zero\")\nelse:\n    print(result)\nfinally:\n    print(\"Cleanup done\")",
+    "options": [
+      "A: Nothing is printed",
+      "B: Only B is true",
+      "C: Code runs and prints correct output",
+      "D: An exception is raised"
+    ],
+    "answer": "C",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.015987"
+  },
+  {
+    "id": 287,
+    "question": "What will be the output of the following Python code?\n\ndef countdown(n):\n    while n > 0:\n        yield n\n        n -= 1\n\ngen = countdown(3)\nprint(next(gen))\nprint(next(gen))",
+    "options": [
+      "A: Nothing is printed",
+      "B: Logical error but no exception",
+      "C: An exception is raised",
+      "D: None of the above"
+    ],
+    "answer": "A",
+    "topic": "Generators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.015987"
+  },
+  {
+    "id": 288,
+    "question": "What will be the output of the following Python code?\n\nwith open(\"sample.txt\", \"w\") as f:\n    f.write(\"Line1\\nLine2\\nLine3\")\n\nwith open(\"sample.txt\", \"r\") as f:\n    lines = f.readlines()\n\nprint(lines[0].strip())",
+    "options": [
+      "A: Output depends on Python version",
+      "B: An exception is raised",
+      "C: Logical error but no exception",
+      "D: Nothing is printed"
+    ],
+    "answer": "A",
+    "topic": "File Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.015987"
+  },
+  {
+    "id": 289,
+    "question": "What will be the output of the following Python code?\n\ntry:\n    a = 10\n    b = 0\n    result = a / b\nexcept ZeroDivisionError:\n    print(\"Division by zero\")\nelse:\n    print(result)\nfinally:\n    print(\"Cleanup done\")",
+    "options": [
+      "A: An exception is raised",
+      "B: Both A and B",
+      "C: Code runs and prints correct output",
+      "D: Logical error but no exception"
+    ],
+    "answer": "C",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.015987"
+  },
+  {
+    "id": 290,
+    "question": "What will be the output of the following Python code?\n\nclass Test:\n    def __enter__(self):\n        print(\"Enter\")\n        return \"Inside\"\n    def __exit__(self, *args):\n        print(\"Exit\")\n\nwith Test() as val:\n    print(val)",
+    "options": [
+      "A: None of the above",
+      "B: Code runs and prints correct output",
+      "C: An exception is raised",
+      "D: Logical error but no exception"
+    ],
+    "answer": "B",
+    "topic": "Context Managers",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.015987"
+  },
+  {
+    "id": 291,
+    "question": "What will be the output of the following Python code?\n\nwith open(\"sample.txt\", \"w\") as f:\n    f.write(\"Line1\\nLine2\\nLine3\")\n\nwith open(\"sample.txt\", \"r\") as f:\n    lines = f.readlines()\n\nprint(lines[0].strip())",
+    "options": [
+      "A: An exception is raised",
+      "B: None of the above",
+      "C: Nothing is printed",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "D",
+    "topic": "File Handling",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.015987"
+  },
+  {
+    "id": 292,
+    "question": "What will be the output of the following Python code?\n\ndef countdown(n):\n    while n > 0:\n        yield n\n        n -= 1\n\ngen = countdown(3)\nprint(next(gen))\nprint(next(gen))",
+    "options": [
+      "A: None of the above",
+      "B: An exception is raised",
+      "C: Nothing is printed",
+      "D: Logical error but no exception"
+    ],
+    "answer": "A",
+    "topic": "Generators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.015987"
+  },
+  {
+    "id": 293,
+    "question": "What will be the output of the following Python code?\n\ndef uppercase(func):\n    def wrapper():\n        return func().upper()\n    return wrapper\n\n@uppercase\ndef greet():\n    return \"hello\"\n\nprint(greet())",
+    "options": [
+      "A: Logical error but no exception",
+      "B: Output depends on Python version",
+      "C: Code runs and prints correct output",
+      "D: An exception is raised"
+    ],
+    "answer": "B",
+    "topic": "Decorators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.015987"
+  },
+  {
+    "id": 294,
+    "question": "What will be the output of the following Python code?\n\ndef uppercase(func):\n    def wrapper():\n        return func().upper()\n    return wrapper\n\n@uppercase\ndef greet():\n    return \"hello\"\n\nprint(greet())",
+    "options": [
+      "A: None of the above",
+      "B: Logical error but no exception",
+      "C: An exception is raised",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "D",
+    "topic": "Decorators",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.015987"
+  },
+  {
+    "id": 295,
+    "question": "What will be the output of the following Python code?\n\nfrom dataclasses import dataclass\n\n@dataclass\nclass Book:\n    title: str\n    pages: int\n\nb = Book(\"Python\", 300)\nprint(b.title)\nprint(b.pages)",
+    "options": [
+      "A: An exception is raised",
+      "B: Logical error but no exception",
+      "C: Code runs and prints correct output",
+      "D: Only B is true"
+    ],
+    "answer": "C",
+    "topic": "Dataclasses",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.015987"
+  },
+  {
+    "id": 296,
+    "question": "What will be the output of the following Python code?\n\nclass A:\n    def __init__(self):\n        self.x = 10\n\n    def display(self):\n        print(self.x)\n\na = A()\na.display()",
+    "options": [
+      "A: An exception is raised",
+      "B: Code runs and prints correct output",
+      "C: Only B is true",
+      "D: Logical error but no exception"
+    ],
+    "answer": "A",
+    "topic": "OOP",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.015987"
+  },
+  {
+    "id": 297,
+    "question": "What will be the output of the following Python code?\n\nfrom dataclasses import dataclass\n\n@dataclass\nclass Book:\n    title: str\n    pages: int\n\nb = Book(\"Python\", 300)\nprint(b.title)\nprint(b.pages)",
+    "options": [
+      "A: Only B is true",
+      "B: Logical error but no exception",
+      "C: Code runs and prints correct output",
+      "D: Nothing is printed"
+    ],
+    "answer": "D",
+    "topic": "Dataclasses",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.015987"
+  },
+  {
+    "id": 298,
+    "question": "What will be the output of the following Python code?\n\nclass Test:\n    def __enter__(self):\n        print(\"Enter\")\n        return \"Inside\"\n    def __exit__(self, *args):\n        print(\"Exit\")\n\nwith Test() as val:\n    print(val)",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: An exception is raised",
+      "C: Logical error but no exception",
+      "D: Output depends on Python version"
+    ],
+    "answer": "D",
+    "topic": "Context Managers",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.015987"
+  },
+  {
+    "id": 299,
+    "question": "What will be the output of the following Python code?\n\nclass Test:\n    def __enter__(self):\n        print(\"Enter\")\n        return \"Inside\"\n    def __exit__(self, *args):\n        print(\"Exit\")\n\nwith Test() as val:\n    print(val)",
+    "options": [
+      "A: Logical error but no exception",
+      "B: An exception is raised",
+      "C: Both A and B",
+      "D: Code runs and prints correct output"
+    ],
+    "answer": "D",
+    "topic": "Context Managers",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.015987"
+  },
+  {
+    "id": 300,
+    "question": "What will be the output of the following Python code?\n\ndef multiplier(factor):\n    def multiply(x):\n        return x * factor\n    return multiply\n\ndouble = multiplier(2)\ntriple = multiplier(3)\nprint(double(5), triple(5))",
+    "options": [
+      "A: Code runs and prints correct output",
+      "B: Nothing is printed",
+      "C: Logical error but no exception",
+      "D: Output depends on Python version"
+    ],
+    "answer": "D",
+    "topic": "Closures",
+    "difficulty": "Hard",
+    "created_at": "2025-09-20T11:26:16.015987"
+  }
+]
